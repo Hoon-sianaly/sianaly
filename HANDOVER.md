@@ -75,7 +75,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\dart-portfolio
 
 작업은 원격을 새로 받은 폴더에서 한다. 새 환경에서는 `git clone https://github.com/Hoon-sianaly/sianaly.git`으로 받고, 기존 폴더에서는 `git fetch origin` 후 `git status --short --branch`로 `main`과의 차이를 확인한다. `main`에 직접 커밋하지 말고 작업 브랜치를 만든다.
 
-옛 로컬 폴더 `C:\sianaly project\sianaly`(브랜치 `codex/inspect-sianaly`, HEAD `a85be6f`)는 Git이 파일 3개만 추적하고 나머지는 미추적인 11-11~12 무렵의 스냅샷이다. 2026-11-14 대조 시 원격 `main`과 내용이 다른 파일이 814개(기업 JSON 775개 포함)였다. 이 폴더의 파일로 `main`을 덮어쓰면 커뮤니티 공개가 되돌려지거나 최신 DART 수치가 옛 값으로 바뀔 수 있으므로 코드 기준으로 쓰지 않는다. 그 폴더에만 있는 것은 `.secrets/`(DART 키 `opendart-key.dpapi`, 백업 설정), `backups/`, `dart-output/`, `output/` 스크린샷, 그리고 원격에 없는 백업 보조 스크립트(`scripts/verify-portable-backup.*`, `verify-local-backups.mjs`, `open-backup-files.ps1`, `setup-backup-window.ps1`, `setup-d1-backup-window.ps1`)와 문서 2개(`scripts/LEGAL-REVIEW-20261108.md`, `PUBLIC-SIGNUP-PREPARATION.md`)다. DART·백업 PowerShell 스크립트는 스크립트가 있는 저장소 루트의 `.secrets/`를 찾으므로, 새 폴더에서 쓰려면 `set-dart-key.ps1`을 다시 실행하거나 백업 설정을 비공개로 옮긴다.
+옛 로컬 폴더 `C:\sianaly project\sianaly`(브랜치 `codex/inspect-sianaly`, HEAD `a85be6f`)는 Git이 파일 3개만 추적하고 나머지는 미추적인 11-11~12 무렵의 스냅샷이다. 2026-11-14 대조 시 원격 `main`과 내용이 다른 파일이 814개(기업 JSON 775개 포함)였다. 이 폴더의 파일로 `main`을 덮어쓰면 커뮤니티 공개가 되돌려지거나 최신 DART 수치가 옛 값으로 바뀔 수 있으므로 코드 기준으로 쓰지 않는다. 그 폴더에만 있는 것은 `.secrets/`(DART 키 `opendart-key.dpapi`, 백업 설정), `backups/`, `dart-output/`, `output/` 스크린샷, 그리고 원격에 없는 백업 보조 스크립트(`scripts/verify-portable-backup.*`, `verify-local-backups.mjs`, `open-backup-files.ps1`, `setup-backup-window.ps1`, `setup-d1-backup-window.ps1`)와 문서 2개(`scripts/LEGAL-REVIEW-20261108.md`, `PUBLIC-SIGNUP-PREPARATION.md`)다. DART·백업 PowerShell 스크립트는 스크립트가 있는 저장소 루트의 `.secrets/`를 찾는다. 2026-11-14에 같은 Windows 사용자 안에서 `.secrets/`(DPAPI라 같은 계정에서만 복호화됨)와 `backups/`를 새 폴더로 복사했고, `check-dart-samsung.ps1`의 실호출(2025 사업보고서)이 일치했다. 백업은 실행한 폴더의 `backups/`에 쌓이므로 앞으로는 새 폴더에서 실행한다. 다른 PC나 사용자에서는 `set-dart-key.ps1`을 다시 실행한다.
 
 ```powershell
 npm ci --ignore-scripts --no-audit --no-fund
@@ -186,7 +186,11 @@ Turnstile 비밀키, Resend SMTP 자격 증명, OAuth 클라이언트 비밀은 
 - [ ] **재무 보류 건과 최신 반영 대조.** 2026-11-06 전체 검토에서 52,573개 수치 중 939개는 근거 미확인, 92개는 출처·기간·계산 차이로 남았다. 당시 최신 원문 재수집 중 네트워크 오류가 기록됐다. 후속 공시 25건 중 5건 보완과 20건 보류의 운영 반영 여부, 자동화 최근 성공과 검토 대기 상태를 확인한다. [전체 재무 검토](data/REVIEW-FINANCIAL-ALL-20261106.md)
 - [ ] **공개된 회원·게시판의 운영 설정 확인.** 2026-11-13 정식 주소에 공개됐으나, 공개 시점의 운영 설정을 대조한 기록이 저장소에 없다. 정식 도메인의 Supabase Site URL·정확한 리디렉션 허용 경로, 가입 허용과 이메일 확인 설정, Turnstile 도메인, Pages 운영 환경변수(`AUTH_*`, `SUPABASE_*`, `POPULAR_DB`), SMTP 가입·복구 수신, 회원 정책 버전(`MEMBER_POLICY_VERSION` `2026-11-10`)을 대시보드와 실제 테스트 계정으로 확인한다. 운영 DB에는 테스트 글을 남기지 않는다. 네이버·카카오와 영어판은 후속 과제다.
 - [ ] **운영 기록.** 기관 회신에서 확정되지 않은 D1 복구 사본의 국가, Supabase 리전 외 로그·지원 범위, 실제 개인정보를 취급하는 관리 경로의 감사 증빙을 회원 공개 전에 재대조한다. 운영 백업 조회 키의 기록상 다음 만료일은 2027-02-09이고, 별도 기기에서 수동 암호 입력으로 USB 사본을 복구하는 실기기 시험은 남아 있다.
-- [ ] **새 작업 환경에서 Pages 빌드와 화면 검증.** 2026-11-14 새 폴더에서 `npm ci`와 Node 검사는 통과했다. Wrangler Functions 빌드와 Pages 로컬 화면 검증, DART 실호출, 원격 CI 기록은 아직 확인하지 않았다.
+- [x] **새 작업 환경에서 Pages 로컬 서버 검증.** 2026-11-14 새 폴더에서 `npm ci`, Node 검사, CI와 같은 Wrangler 3.114.17 Functions 빌드, DART 실호출 확인이 통과했다. `wrangler@4 pages dev`는 처음에 `write EOF`로 실패했다. 원인은 Microsoft Visual C++ 재배포 패키지(x64)가 없어 `workerd.exe`가 `0xC0000135`(DLL 없음)로 시작하지 못한 것이었고, 설치 후 정상 기동했다. 새 PC에서도 이 패키지를 먼저 설치한다. 로컬(`127.0.0.1:8788`) 확인 결과는 다음과 같다.
+  - 홈·`/company?company=samsung`(제목·canonical 포함)·기업 JSON·`/sitemap.xml`(`<loc>` 2,765개)·`/api/popular`(로컬 D1 기록 포함)는 200이다.
+  - `/dart-notices`·`/dart-notices.html`은 `/board#board-notices`로 301 이동한다. `.html` 주소는 확장자 없는 주소로 308 이동한다.
+  - `/board`·`/reports`는 302로 홈에 가고 `/api/account/*`는 404다. 로컬 호스트는 커뮤니티 허용 목록에 없으므로 의도된 동작이다. 게시판·회원 기능 자체는 `dev.sianaly.com`에서 확인한다.
+  - 원격 CI 기록은 아직 확인하지 않았다.
 
 ## 10. 수정 시 주의할 점
 
