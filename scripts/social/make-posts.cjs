@@ -11,9 +11,29 @@ const {blogPage, blogText} = require('./blog.cjs');
 
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map(s => { const [k, ...v] = s.trim().split(/\s+/); return [k, v.join(' ') || true]; }));
 const now = L.kstNow();
-const slot = !args.slot || args.slot === 'auto' ? (now.hour < 12 ? 'morning' : 'evening') : args.slot;
+// auto: 올릴 시각(06:30 / 18:30) 중 지금과 맞는 순서를 골라요.
+//   - 곧 올릴 시각이 1시간 안에 있으면 그 순서 (미리 시작한 경우)
+//   - 지난 시각이 5시간 안이면 그 순서 (GitHub 예약이 늦게 시작한 경우)
+//   - 둘 다 아니면 만들지 않아요. 예약이 몇 시간씩 늦어 자정을 넘겼을 때 다음 날 아침 글을 한밤중에 올리는 일을 막아요.
+const EARLY = 60, LATE = 5 * 60;
+function autoSlot() {
+  const t = Date.now(), list = [];
+  for (const d of [-1, 0, 1]) for (const [name, hm] of Object.entries(L.TIMES)) {
+    const day = L.kstNow(new Date(t + d * 864e5)).date;
+    list.push({slot: name, date: day, at: Date.parse(`${day}T${hm}:00+09:00`)});
+  }
+  const mins = x => (x.at - t) / 60000;
+  return list.find(x => mins(x) >= 0 && mins(x) <= EARLY) || list.filter(x => mins(x) < 0 && -mins(x) <= LATE).sort((x, y) => y.at - x.at)[0] || null;
+}
+const auto = !args.slot || args.slot === 'auto' ? autoSlot() : null;
+if ((!args.slot || args.slot === 'auto') && !auto) {
+  console.log(`지금(${now.date} ${String(now.hour).padStart(2, '0')}:${String(now.minute).padStart(2, '0')})은 올릴 시각(06:30 / 18:30)에서 너무 멀어서 만들지 않아요. 직접 실행할 때는 순서를 morning/evening으로 골라 주세요.`);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'skip=true\n');
+  process.exit(0);
+}
+const slot = auto ? auto.slot : args.slot;
 if (!L.TIMES[slot]) throw Error('slot은 morning 또는 evening이어야 해요.');
-const date = args.date || now.date;
+const date = args.date || (auto ? auto.date : now.date);
 const outRoot = path.resolve(args.out || path.join(L.root, 'output', 'social'));
 const state = args.state && fs.existsSync(args.state) ? L.readJSON(args.state) : {posted: []};
 const posted = state.posted || [];

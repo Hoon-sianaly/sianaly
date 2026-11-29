@@ -3,7 +3,9 @@ name: Daily social posts
 #   아침·저녁 모두 랜덤으로 고른 기업 하나 (최근 90일에 올린 기업은 빼고 골라요)
 #   인스타는 자동으로 올라가요. 네이버 블로그는 자동 글쓰기 기능이 없어서(2020년 종료),
 #   다 만든 초안을 GitHub 알림(이슈)으로 보내고 발행 버튼만 사람이 눌러요.
-# GitHub 예약 실행은 몇 분~수십 분 늦게 시작할 때가 있어서 40분 일찍 만들기 시작하고, 정해진 시각까지 기다렸다가 올려요.
+# 제시간 실행은 Cloudflare 예약(scripts/social/cron-worker)이 06:20 / 18:20에 이 작업을 깨워서 해요.
+# 아래 GitHub 예약은 예비용이에요. 몇 시간씩 늦게 시작할 때가 있어서, 올릴 시각에서 5시간 넘게 지나면 만들지 않아요.
+# 먼저 시작한 실행이 정해진 시각까지 기다렸다가 올리고, 나중 것은 "이미 올렸어요" 하고 끝나요.
 # 자세한 설명과 키 넣는 방법: scripts/SOCIAL-AUTOPOST.md
 on:
   schedule:
@@ -12,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: '어느 순서를 만들까요? (auto = 지금 시각 기준)'
+        description: '어느 순서를 만들까요? (auto = 가까운 올릴 시각 기준, 너무 멀면 건너뜀)'
         type: choice
         options: [auto, morning, evening]
         default: auto

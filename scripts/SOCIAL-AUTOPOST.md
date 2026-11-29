@@ -91,13 +91,52 @@
 
 ---
 
-## 4. 직접 실행하기
+## 4. 제시간에 올리기 (Cloudflare 예약, 처음 한 번 약 15분)
+
+GitHub의 무료 예약 실행은 시각을 꼭 지켜 주지 않아요. 몇 시간씩 늦게 시작하거나 건너뛰기도 해요 (2026-11-29에 아침 것은 5시간 늦고 저녁 것은 안 왔어요).
+그래서 **Cloudflare의 무료 예약 기능(Workers Cron)**이 06:20, 18:20에 GitHub 작업을 깨워요. 작업은 06:30 / 18:30까지 기다렸다가 올려요.
+GitHub 예약도 예비로 남겨 둬요. 먼저 시작한 실행이 올리고, 나중 것은 "이미 올렸어요" 하고 끝나요.
+
+**늦게 시작했을 때 지키는 규칙**
+- 올릴 시각에서 **5시간 넘게 지났으면** 만들지 않아요. (아침 글은 11:30까지, 저녁 글은 23:30까지만 올려요)
+- 그래서 저녁 예약이 자정을 넘겨 시작해도 다음 날 아침 글을 한밤중에 올리지 않아요.
+
+### ① GitHub 키 만들기 (Cloudflare가 GitHub 작업을 깨울 때 쓰는 키)
+1. GitHub 오른쪽 위 프로필 사진 → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**
+2. 이렇게 골라요.
+   - Token name: `sianaly-social-cron`
+   - Expiration: **1년**(또는 고를 수 있으면 만료 없음). 만료되면 같은 방법으로 새로 만들어 ③에서 바꿔요.
+   - Repository access: **Only select repositories → Hoon-sianaly/sianaly**
+   - Permissions → Repository permissions → **Actions: Read and write** (다른 건 손대지 않아요)
+3. **Generate token** → 나온 키를 복사해요. 이 키는 다시 볼 수 없으니 바로 ③에 넣어요. 채팅이나 파일에는 적지 마세요.
+
+### ② Cloudflare에 예약 프로그램 만들기
+1. [dash.cloudflare.com](https://dash.cloudflare.com) 로그인 → 왼쪽 **Workers & Pages → 만들기(Create) → Worker 만들기(Create Worker)**
+2. 이름: `sianaly-social-cron` → **배포(Deploy)**
+3. **코드 편집(Edit code)** → 안에 있는 글을 모두 지우고, 저장소의 `scripts/social/cron-worker/worker.js` 내용을 통째로 붙여넣기 → **배포(Deploy)**
+4. Worker 화면 **설정(Settings) → 트리거(Triggers) → Cron 트리거 추가**를 두 번 해서 아래 두 줄을 넣어요. (시각은 세계 표준시(UTC)로 적어요)
+   - `20 21 * * *` → 한국 06:20
+   - `20 9 * * *` → 한국 18:20
+
+### ③ Cloudflare에 GitHub 키 넣기
+1. 같은 Worker 화면 **설정(Settings) → 변수 및 비밀(Variables and Secrets) → 추가(Add)**
+2. 유형: **비밀(Secret)**, 이름: `GH_TOKEN`, 값: ①에서 복사한 키 → **배포(Deploy)**
+
+### 잘 되는지 확인
+- 다음 06:30 / 18:30에 인스타에 글이 올라오면 끝이에요.
+- GitHub Actions 목록에서 그 실행이 "Manually run by …"(Cloudflare가 깨운 것)로 보여요.
+- Cloudflare Worker 화면 **로그(Logs)**에서 "Started the Daily social posts workflow."가 보이면 깨우기가 된 거예요.
+- 무료 요금제로 충분해요 (Worker 예약은 하루 2번만 돌아요).
+
+---
+
+## 5. 직접 실행하기
 
 GitHub → **Actions → Daily social posts → Run workflow**에 선택지가 3개 있어요.
 
 | 선택지 | 뜻 |
 |---|---|
-| 어느 순서를 만들까요? | `auto` = 지금 시각 기준 (낮 12시 전이면 아침, 후면 저녁). `morning`/`evening`으로 정할 수도 있어요. |
+| 어느 순서를 만들까요? | `auto` = 가까운 올릴 시각 기준 (1시간 뒤까지 또는 5시간 전까지). 그 밖의 시각이면 만들지 않아요. 아무 때나 만들려면 `morning`/`evening`을 골라요. |
 | 실제로 올릴까요? (upload) | 끄면 만들고 검토만 해요. 켜면 인스타에 올려요. |
 | 이미 올린 순서라도 다시 올릴까요? (force) | 그날 그 순서를 이미 올린 기록이 있어도 다시 만들어 올려요. **올리기가 실패해서 다시 시도할 때만** 켜요. |
 
@@ -106,9 +145,9 @@ GitHub → **Actions → Daily social posts → Run workflow**에 선택지가 3
 
 ---
 
-## 5. 알아 두면 좋은 것
+## 6. 알아 두면 좋은 것
 
-- **예약 시각**: GitHub 예약은 가끔 늦게 시작해요. 그래서 40분 일찍(05:50, 17:50) 만들기 시작하고, 정해진 시각까지 기다렸다가 올려요. 아주 붐비는 날은 몇 분 늦을 수 있어요.
+- **예약 시각**: Cloudflare가 06:20 / 18:20에 깨우고, GitHub 예약(05:50 / 17:50 시작)은 예비예요. 둘 다 정해진 시각까지 기다렸다가 올려요.
 - **예약은 `main`에 있는 것만 돌아요**: 올리기 프로그램을 고치면 `main`에 합쳐야 다음 예약부터 바뀐 대로 돌아요. 바뀌는 건 자동 올리기 프로그램뿐이고, 사이트 화면은 그대로예요.
 - **같은 걸 두 번 올리지 않아요**: 무엇을 올렸는지 `social-posts` 브랜치의 `state.json`에 적어 둬요.
 - **실패하면**: GitHub가 메일로 알려 줘요. Actions 화면에서 그날 작업을 열면 맨 아래 "올리기 결과"에 이유가 한국어로 나와요.
@@ -131,6 +170,7 @@ GitHub → **Actions → Daily social posts → Run workflow**에 선택지가 3
 | `scripts/social/review-posts.cjs` | 1차(내용)·2차(파일) 검토 |
 | `scripts/social/upload-instagram.cjs` | 인스타 카드뉴스 올리기 (두 종류 키 모두 지원) |
 | `scripts/social/finish.cjs` | 정해진 시각까지 기다리기, 올린 기록 남기기 |
+| `scripts/social/cron-worker/worker.js` | Cloudflare 예약 프로그램 (06:20 / 18:20에 GitHub 작업 깨우기) |
 | `scripts/social/push-store.sh` | 올린 기록·카드 그림을 `social-posts` 브랜치에 저장 |
 | `scripts/social/blog.cjs`, `post-blog-draft.cjs` | 네이버 블로그 초안 (지금은 꺼 둠) |
 | `.github/workflows/social-daily.yml` | 매일 예약 실행 |
