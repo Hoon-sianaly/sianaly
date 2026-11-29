@@ -2,7 +2,8 @@
 // Makes one slot of daily posts: one Instagram card news (jpg set) and one Naver blog draft (같은 그림 + 설명 글).
 //   morning (06:30 KST), evening (18:30 KST): 둘 다 랜덤으로 고른 기업 하나 (최근 90일에 올린 기업은 빼고 골라요)
 //   --topic earnings 를 주면 공시로 새로 반영된 실적 하나를 골라요 (지금은 안 써요)
-// Usage: node scripts/social/make-posts.cjs [--slot morning|evening|auto] [--topic random|earnings] [--out output/social] [--state state.json] [--date YYYY-MM-DD] [--preview]
+//   extra: 정해진 시각과 상관없이 지금 바로 하나 더 올려요 (처음 계정을 채울 때). 하루에 여러 번 가능 (extra-1, extra-2 …)
+// Usage: node scripts/social/make-posts.cjs [--slot morning|evening|extra|auto] [--topic random|earnings] [--out output/social] [--state state.json] [--date YYYY-MM-DD] [--preview]
 'use strict';
 const fs = require('node:fs'), path = require('node:path');
 const L = require('./lib.cjs');
@@ -32,11 +33,13 @@ if ((!args.slot || args.slot === 'auto') && !auto) {
   process.exit(0);
 }
 const slot = auto ? auto.slot : args.slot;
-if (!L.TIMES[slot]) throw Error('slot은 morning 또는 evening이어야 해요.');
+if (!L.TIMES[slot] && slot !== 'extra') throw Error('slot은 morning, evening, extra 중 하나여야 해요.');
 const date = args.date || (auto ? auto.date : now.date);
 const outRoot = path.resolve(args.out || path.join(L.root, 'output', 'social'));
 const state = args.state && fs.existsSync(args.state) ? L.readJSON(args.state) : {posted: []};
 const posted = state.posted || [];
+// 글 이름표: 2026-11-30-morning, 2026-11-30-extra-3 처럼 만들어요.
+const tag = slot === 'extra' ? `extra-${posted.filter(p => p.date === date && p.slot === 'extra').length + 1}` : slot;
 const preview = !!args.preview; // 미리보기 전용: ffmpeg 없이 PNG로만 만들어요 (실제로 올릴 때는 JPG)
 
 async function usable(key) {
@@ -50,7 +53,7 @@ async function usable(key) {
 async function pickRandom() {
   const recent = new Set(posted.filter(p => p.date >= addDays(date, -90)).map(p => p.key));
   const pool = L.catalog().filter(c => !recent.has(c.key));
-  const rand = L.seededRandom(`${date}-${slot}-random`);
+  const rand = L.seededRandom(`${date}-${tag}-random`);
   for (let tries = 0; tries < 400 && pool.length; tries++) {
     const [entry] = pool.splice(Math.floor(rand() * pool.length), 1);
     const company = await usable(entry.key).catch(() => null);
@@ -174,18 +177,18 @@ async function render(pick, dir) {
 }
 
 (async () => {
-  if (posted.some(p => p.id === `${date}-${slot}` && p.uploaded) && !args.force) {
-    console.log(`${date}-${slot}은 이미 올렸어요. 다시 만들지 않아요 (--force로 강제 가능).`);
+  if (posted.some(p => p.id === `${date}-${tag}` && p.uploaded) && !args.force) {
+    console.log(`${date}-${tag}은 이미 올렸어요. 다시 만들지 않아요 (--force로 강제 가능).`);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'skip=true\n');
     return;
   }
   let pick = args.topic === 'earnings' ? await pickEarnings() : await pickRandom();
   if (!pick) { console.log('새로 반영된 실적이 없어 랜덤 기업으로 대신 만들어요.'); pick = await pickRandom(); }
-  const id = `${date}-${slot}`, dir = path.join(outRoot, id);
+  const id = `${date}-${tag}`, dir = path.join(outRoot, id);
   fs.rmSync(dir, {recursive: true, force: true});
   fs.mkdirSync(dir, {recursive: true});
   const made = await render(pick, dir);
-  const manifest = {id, date, slot, uploadAt: `${date}T${L.TIMES[slot]}:00+09:00`, topic: pick.topic, update: pick.update || null,
+  const manifest = {id, date, slot, uploadAt: slot === 'extra' ? new Date().toISOString() : `${date}T${L.TIMES[slot]}:00+09:00`, topic: pick.topic, update: pick.update || null,
     facts: pick.facts, slides: made.slides, files: {card: made.card, blog: 'blog.html'},
     text: captions(pick, made.slides, made.card), createdAt: new Date().toISOString()};
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2));
