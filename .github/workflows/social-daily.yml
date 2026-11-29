@@ -14,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: '어느 순서를 만들까요? (auto = 가까운 올릴 시각 기준, 너무 멀면 건너뜀)'
+        description: '어느 순서를 만들까요? (auto = 가까운 올릴 시각 기준, 너무 멀면 건너뜀 / extra = 지금 바로 하나 더)'
         type: choice
-        options: [auto, morning, evening]
+        options: [auto, morning, evening, extra]
         default: auto
       upload:
         description: '검토를 통과하면 실제로 올릴까요? (끄면 만들고 검토만 해요)'
