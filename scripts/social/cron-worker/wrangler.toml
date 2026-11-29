@@ -1,0 +1,10 @@
+# Only needed if you deploy from the command line (npx wrangler deploy).
+# The dashboard way in scripts/SOCIAL-AUTOPOST.md does not use this file.
+name = "sianaly-social-cron"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[triggers]
+# UTC times: 21:20 UTC = 06:20 KST, 09:20 UTC = 18:20 KST
+crons = ["20 21 * * *", "20 9 * * *"]
