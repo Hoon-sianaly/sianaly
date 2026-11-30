@@ -19,13 +19,21 @@ const HOSTS = {instagram: 'https://graph.instagram.com', facebook: 'https://grap
 let host = /^IG/.test(token || '') ? 'instagram' : 'facebook';
 
 class ApiError extends Error {}
-async function call(method, endpoint, params = {}, on = host) {
+// 메타가 "요청이 너무 많아요"(코드 4, 17, 32, 613)라고 하면 5분씩 쉬었다가 최대 4번 다시 해 봐요.
+const LIMIT_CODES = new Set([4, 17, 32, 613]);
+const LIMIT_WAIT = Number(process.env.IG_LIMIT_WAIT_MS || 5 * 60 * 1000);
+async function call(method, endpoint, params = {}, on = host, tries = 4) {
   const url = new URL(`${HOSTS[on]}/${version}${endpoint}`);
   const body = new URLSearchParams({...params, access_token: token});
   const res = method === 'GET' ? await fetch(url + '?' + body) : await fetch(url, {method, body});
   const data = await res.json().catch(() => ({}));
   if (!res.ok || data.error) {
     const e = data.error || {};
+    if (LIMIT_CODES.has(e.code) && tries > 0) {
+      console.log(`메타 요청 한도에 걸렸어요 (코드 ${e.code}, 사용량 ${res.headers.get('x-app-usage') || '-'}). ${LIMIT_WAIT / 60000}분 쉬고 다시 해요. 남은 횟수 ${tries}`);
+      await sleep(LIMIT_WAIT);
+      return call(method, endpoint, params, on, tries - 1);
+    }
     const err = new ApiError(`${endpoint} 실패 (${res.status}, 코드 ${e.code ?? '-'}): ${e.message || JSON.stringify(data)}`);
     err.code = e.code;
     throw err;
