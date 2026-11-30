@@ -19,7 +19,7 @@ const one = checker('1차 검토 (내용)');
   for (const s of m.sources) one.check(s.name && (!s.url || /^https:\/\/[^\s]+$/.test(s.url)), `출처 "${s.name}"의 이름과 주소 모양이 맞아요`);
   const work = path.join(dir, 'work');
   const html = fs.readdirSync(work).filter(n => n.endsWith('.html')).map(n => fs.readFileSync(path.join(work, n), 'utf8')).join('\n');
-  const visible = html.replace(/<style[\s\S]*?<\/style>/g, '').replace(/<script[\s\S]*?<\/script>/g, '');
+  const visible = html.replace(/<style[\s\S]*?<\/style>/g, '').replace(/<script[\s\S]*?<\/script>/g, '').replace(/data:[^"]+/g, ''); // 사진 데이터는 글자가 아니에요
   one.check(!/undefined|NaN|Infinity|\bnull\b|\[object/.test(visible), '그림 안에 깨진 글자(undefined, NaN 등)가 없어요');
   one.check(/투자 권유/.test(visible), '그림에 "투자 권유 아님" 안내가 있어요');
   one.check(visible.includes('자료: '), '그림 아래에 자료(출처) 표시가 있어요');
