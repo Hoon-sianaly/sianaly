@@ -1,0 +1,85 @@
+name: Custom social card
+# 요청할 때만 도는 카드뉴스 (인물 카드, 경제 뉴스 등). 자동 예약은 없어요.
+#   1. Claude가 출처를 확인해서 social/custom/<이름>.json 을 쓰고, 미리보기를 주인에게 보여 줘요.
+#   2. 주인이 OK하면 그 파일이 있는 브랜치에서 이 작업을 "Run workflow"로 실행해요.
+#   3. 2번 검토(내용·파일)를 통과해야만 인스타에 올라가요.
+# 자세한 설명: scripts/SOCIAL-AUTOPOST.md
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: '카드 내용 파일 (예: social/custom/warren-buffett.json)'
+        type: string
+        required: true
+      upload:
+        description: '검토를 통과하면 인스타에 올릴까요? (끄면 만들고 검토만 해요)'
+        type: boolean
+        default: false
+permissions:
+  contents: write # 카드 그림과 올린 기록을 social-posts 브랜치에 저장
+concurrency:
+  group: social-daily-posts # 매일 올리기와 같은 줄에 서서 기록이 엉키지 않게 해요
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Korean fonts and ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk ffmpeg > /dev/null
+
+      - name: Load posting history
+        run: |
+          mkdir -p social-store
+          if git fetch --depth=1 origin social-posts 2>/dev/null; then git archive FETCH_HEAD | tar -x -C social-store; fi
+
+      - name: Make the cards
+        id: make
+        env:
+          SPEC: ${{ inputs.spec }}
+        run: node scripts/social/make-custom.cjs "$SPEC" --out output/social
+
+      - name: Review twice (내용 검토 + 파일 검토)
+        run: REVIEW_VERBOSE=1 node scripts/social/review-custom.cjs "${{ steps.make.outputs.dir }}"
+
+      - name: Keep the files for checking (7 days)
+        if: always() && steps.make.outputs.dir != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-${{ steps.make.outputs.id }}
+          path: |
+            ${{ steps.make.outputs.dir }}/*.jpg
+            ${{ steps.make.outputs.dir }}/*.json
+          retention-days: 7
+
+      - name: Put card images on the public social-posts branch
+        if: inputs.upload
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "social-store/posts/${{ steps.make.outputs.id }}"
+          cp "${{ steps.make.outputs.dir }}"/*.jpg "social-store/posts/${{ steps.make.outputs.id }}/"
+          find social-store/posts -mindepth 1 -maxdepth 1 -type d | sort | head -n -20 | xargs -r rm -rf
+          bash scripts/social/push-store.sh "Card images for ${{ steps.make.outputs.id }}"
+
+      - name: Upload to Instagram (card news)
+        if: inputs.upload
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/social-posts/posts/${{ steps.make.outputs.id }}
+        run: node scripts/social/upload-instagram.cjs "${{ steps.make.outputs.dir }}"
+
+      - name: Save what was posted
+        if: always() && inputs.upload && steps.make.outputs.dir != ''
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/social/finish.cjs record "${{ steps.make.outputs.dir }}" social-store/state.json
+          bash scripts/social/push-store.sh "Posted ${{ steps.make.outputs.id }}"

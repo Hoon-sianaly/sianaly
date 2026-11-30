@@ -120,6 +120,15 @@ function ffmpegPath() {
 }
 
 let profileDir;
+// 카드 글자가 칸을 넘치지 않는지 브라우저로 열어서 확인해요 (카드 안 스크립트가 data-fit="ok|over"를 적어요).
+function fits(htmlFile, width, height) {
+  profileDir ||= fs.mkdtempSync(path.join(os.tmpdir(), 'sianaly-shot-'));
+  const dom = execFileSync(browserPath(), ['--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', '--no-first-run', '--mute-audio',
+    `--user-data-dir=${profileDir}`, '--force-device-scale-factor=1', `--window-size=${width},${height}`, '--virtual-time-budget=3000',
+    '--dump-dom', 'file:///' + htmlFile.replace(/\\/g, '/').replace(/^\//, '')], {stdio: ['ignore', 'pipe', 'ignore'], timeout: 60000}).toString();
+  const m = dom.match(/data-fit="(ok|over)"/);
+  return m ? m[1] === 'ok' : null;
+}
 function screenshot(htmlFile, pngFile, width, height) {
   profileDir ||= fs.mkdtempSync(path.join(os.tmpdir(), 'sianaly-shot-'));
   execFileSync(browserPath(), ['--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', '--no-first-run', '--mute-audio',
@@ -144,4 +153,4 @@ function jpegSize(file) {
 }
 
 module.exports = {root, SITE, TIMES, readJSON, catalog, loadCompany, money, buildFacts, describeChange, eunNeun, plainLabel, quarterLabel,
-  seededRandom, kstNow, screenshot, ffmpeg, jpegSize};
+  seededRandom, kstNow, screenshot, fits, ffmpeg, jpegSize};
