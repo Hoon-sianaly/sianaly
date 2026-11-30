@@ -42,18 +42,28 @@ function body(slide, format, theme) {
   switch (slide.type) {
     case 'cover': return `<div class="chip">${esc(slide.chip)}</div><h1 class="big">${esc(slide.title)}</h1>`
       + `<div class="meta">${esc(slide.meta)}</div><p class="lead">${esc(slide.subtitle)}</p>`;
-    case 'list': return `<h2>${esc(slide.heading)}</h2><ol class="list">${slide.items.map((it, i) => `<li><span class="n">${i + 1}</span><div><b>${esc(it.name)}</b><p>${esc(it.desc)}</p></div></li>`).join('')}</ol>`;
+    case 'list': return `<h2>${esc(slide.heading)}</h2><ol class="list">${slide.items.map((it, i) => `<li><span class="n">${i + 1}</span><div><b>${esc(it.name)}</b>${it.desc ? `<p>${esc(it.desc)}</p>` : ''}</div></li>`).join('')}</ol>`;
     case 'numbers': return `<h2>${esc(slide.heading)}</h2><div class="period">${esc(slide.period)}</div>`
       + slide.items.map(it => `<div class="num"><div class="nl">${esc(it.label)}</div><div class="nv${it.negative ? ' neg' : ''}">${esc(it.value)}</div>`
         + (it.change ? `<div class="${dirClass(it.change)}">${esc(it.change.text)}</div>` : '') + `</div>`).join('')
       + (slide.note ? `<p class="note">${esc(slide.note)}</p>` : '');
     case 'chart': return `<h2>${esc(slide.heading)}</h2>` + slide.series.map(s => barChart(s, chartWidth, theme)).join('') + (slide.note ? `<p class="note">${esc(slide.note)}</p>` : '');
+    // 인물·뉴스 카드용: 항목: 값 표 (예: 출생 1930년 / 회사 버크셔 해서웨이)
+    case 'facts': return `<h2>${esc(slide.heading)}</h2><dl class="facts">${slide.items.map(it => `<div><dt>${esc(it.label)}</dt><dd>${esc(it.value)}</dd></div>`).join('')}</dl>`
+      + (slide.note ? `<p class="note">${esc(slide.note)}</p>` : '');
+    case 'quote': return `<h2>${esc(slide.heading)}</h2><blockquote>“${esc(slide.quote)}”</blockquote>` + (slide.by ? `<p class="by">— ${esc(slide.by)}</p>` : '') + (slide.note ? `<p class="note">${esc(slide.note)}</p>` : '');
     case 'message': return `<h2>${esc(slide.heading)}</h2><p class="msg">${esc(slide.body)}</p>`;
     case 'outro': return `<div class="chip">${esc(slide.chip)}</div><h2 class="out">${esc(slide.heading)}</h2><p class="lead">${esc(slide.body)}</p>`
       + `<div class="url">${esc(SITE)}</div><p class="note">${esc(slide.note)}</p>`;
     default: throw Error('알 수 없는 슬라이드 종류: ' + slide.type);
   }
 }
+
+// 두 디자인에 함께 쓰는 모양 (색은 글자색을 따라가요)
+const COMMON_CSS = `.facts{display:flex;flex-direction:column;gap:0;border-top:2px solid currentColor;border-color:rgba(127,150,190,.35)}
+.facts div{display:flex;gap:28px;padding:26px 4px;border-bottom:2px solid rgba(127,150,190,.25)}
+.facts dt{flex:none;width:220px;font-size:34px;font-weight:700;opacity:.65}.facts dd{font-size:40px;font-weight:800;line-height:1.35}
+blockquote{font-size:60px;line-height:1.4;font-weight:900}.by{font-size:36px;font-weight:700;opacity:.7}`;
 
 const CSS_LIGHT = f => `*{box-sizing:border-box;margin:0;padding:0}
 html,body{width:${f.width}px;height:${f.height}px;overflow:hidden}
@@ -119,14 +129,16 @@ h2.out{font-size:76px;white-space:pre-line}.url{font-size:62px;font-weight:900;c
 .note{font-size:28px;line-height:1.5;color:rgba(255,255,255,.55)}
 `;
 
-function slideHTML(slide, format, index, total, theme = 'light') {
+// opts.source: 아래쪽 "자료:" 글자 (기본은 전자공시)
+function slideHTML(slide, format, index, total, theme = 'light', opts = {}) {
   if (!BARS[theme]) throw Error('알 수 없는 디자인: ' + theme);
   const f = FORMATS[format];
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
-${theme === 'dark' ? CSS_DARK(f) : CSS_LIGHT(f)}</style></head><body>
+${theme === 'dark' ? CSS_DARK(f) : CSS_LIGHT(f)}${COMMON_CSS}</style></head><body>
 <header><img src="${symbol}" alt=""><span>SIANALY</span><span class="pg">${index + 1} / ${total}</span></header>
 <main>${body(slide, format, theme)}</main>
-<footer><span>자료: 전자공시(DART) · ${esc(SITE)}</span><span>투자 권유 아님</span></footer>
+<footer><span>자료: ${esc(opts.source || '전자공시(DART)')} · ${esc(SITE)}</span><span>투자 권유 아님</span></footer>
+<script>addEventListener('load',()=>{const b=document.body;b.setAttribute('data-fit',b.scrollHeight<=b.clientHeight+1&&b.scrollWidth<=b.clientWidth+1?'ok':'over')})</script>
 </body></html>`;
 }
 

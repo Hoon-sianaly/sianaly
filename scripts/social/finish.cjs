@@ -19,7 +19,7 @@ if (cmd === 'wait') {
   const state = fs.existsSync(stateArg) ? JSON.parse(fs.readFileSync(stateArg, 'utf8')) : {posted: []};
   const draft = read('blog-draft.json'), ig = read('upload-instagram.json'), review = read('review.json');
   state.posted = (state.posted || []).filter(p => p.id !== m.id);
-  state.posted.push({id: m.id, date: m.date, slot: m.slot, topic: m.topic, key: m.facts.key, name: m.facts.name, year: m.facts.latest.year, quarter: m.facts.latest.quarter,
+  state.posted.push({id: m.id, date: m.date, slot: m.slot, topic: m.topic, key: m.facts?.key ?? null, name: m.facts?.name ?? m.title ?? null, year: m.facts?.latest.year ?? null, quarter: m.facts?.latest.quarter ?? null,
     reviewOk: !!review?.ok, blogDraft: draft?.url || null, instagram: ig?.url || null, uploaded: !!(draft?.url || ig?.url)});
   state.posted = state.posted.slice(-500);
   fs.mkdirSync(path.dirname(path.resolve(stateArg)), {recursive: true});

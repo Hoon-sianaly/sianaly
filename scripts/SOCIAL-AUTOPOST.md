@@ -145,7 +145,22 @@ GitHub → **Actions → Daily social posts → Run workflow**에 선택지가 3
 
 ---
 
-## 6. 알아 두면 좋은 것
+## 6. 요청할 때만 만드는 카드 (인물 카드, 경제 뉴스 등)
+
+자동 올리기와 따로, 원할 때 Claude에게 "워런 버핏 인물카드 만들어 줘", "오늘 금리 뉴스 카드 만들어 줘"처럼 말하면 돼요.
+
+1. Claude가 믿을 만한 기사·자료를 찾아 사실을 확인하고, 카드 내용을  파일로 써요. 출처가 없으면 만들지 않아요.
+2. 미리보기 그림을 보여 드려요. 고칠 곳이 있으면 말해 주세요.
+3. OK하시면 Claude가 GitHub **Actions → Custom social card → Run workflow**를 이렇게 실행해요.
+   - Use workflow from: 카드 파일이 있는 브랜치
+   - 카드 내용 파일:    - 인스타에 올릴까요: 켜기
+4. 2번 검토(출처·깨진 글자·**글자가 카드 밖으로 넘치는지**·인스타 규칙 / 카드 크기·용량)를 통과해야만 올라가요.
+
+- 카드 아래에는 "자료: 출처 이름"이, 인스타 글 끝에는 출처 주소와 "투자 권유 아님" 안내가 자동으로 붙어요.
+- 카드 종류: 표지, 한눈에 보기(항목: 값 표), 목록, 큰 숫자, 그래프, 인용(명언), 한 줄 정리. 마지막 장은 sianaly.com 안내가 자동으로 붙어요.
+- 디자인은 기본이 흰 바탕이고, 로 남색 바탕을 고를 수 있어요.
+- 내 컴퓨터에서 미리보기: 
+## 7. 알아 두면 좋은 것
 
 - **예약 시각**: Cloudflare가 06:20 / 18:20에 깨우고, GitHub 예약(05:50 / 17:50 시작)은 예비예요. 둘 다 정해진 시각까지 기다렸다가 올려요.
 - **예약은 `main`에 있는 것만 돌아요**: 올리기 프로그램을 고치면 `main`에 합쳐야 다음 예약부터 바뀐 대로 돌아요. 바뀌는 건 자동 올리기 프로그램뿐이고, 사이트 화면은 그대로예요.
@@ -167,6 +182,7 @@ GitHub → **Actions → Daily social posts → Run workflow**에 선택지가 3
 |---|---|
 | `scripts/social/make-posts.cjs` | 기업 고르기 → 카드 그림 6장 + 인스타 글 만들기 |
 | `scripts/social/slides.cjs` | 카드 화면 디자인 |
+| `scripts/social/make-custom.cjs`, `review-custom.cjs` | 요청할 때만 만드는 카드 만들기·검토 (`.github/workflows/social-custom.yml`로 올려요) |
 | `scripts/social/review-posts.cjs` | 1차(내용)·2차(파일) 검토 |
 | `scripts/social/upload-instagram.cjs` | 인스타 카드뉴스 올리기 (두 종류 키 모두 지원) |
 | `scripts/social/finish.cjs` | 정해진 시각까지 기다리기, 올린 기록 남기기 |
