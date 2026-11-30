@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 // Makes one slot of daily posts: one Instagram card news (jpg set) and one Naver blog draft (같은 그림 + 설명 글).
-//   morning (06:30 KST), evening (18:30 KST): 둘 다 랜덤으로 고른 기업 하나 (최근 90일에 올린 기업은 빼고 골라요)
+//   morning (06:30 KST): 코스피 시가총액 순서대로 다음 기업 하나
+//   evening (18:30 KST): 코스닥 시가총액 순서대로 다음 기업 하나
+//   (이미 올린 기업은 건너뛰고, 실적 자료가 모자란 기업도 건너뛰어요. extra는 코스피 순서를 이어 가요)
+//   --topic random 을 주면 예전처럼 랜덤으로 골라요
 //   --topic earnings 를 주면 공시로 새로 반영된 실적 하나를 골라요 (지금은 안 써요)
 //   extra: 정해진 시각과 상관없이 지금 바로 하나 더 올려요 (처음 계정을 채울 때). 하루에 여러 번 가능 (extra-1, extra-2 …)
 // Usage: node scripts/social/make-posts.cjs [--slot morning|evening|extra|auto] [--topic random|earnings] [--out output/social] [--state state.json] [--date YYYY-MM-DD] [--preview]
@@ -50,6 +53,23 @@ async function usable(key) {
   return L.loadCompany(key);
 }
 
+// 시가총액 순위(profile.rank, 시장별 1위부터)대로 아직 안 올린 기업을 골라요.
+const rankLabel = pick => pick.topic === 'rank' ? `${pick.market === 'KOSDAQ' ? '코스닥' : '코스피'} 시가총액 ${pick.rank}위` : null;
+async function pickByRank() {
+  const market = slot === 'evening' ? 'KOSDAQ' : 'KOSPI';
+  const done = new Set(posted.filter(p => p.reviewOk !== false && (p.uploaded || p.instagram)).map(p => p.key));
+  const list = L.catalog().filter(c => c.market === market && !done.has(c.key))
+    .map(c => ({c, rank: L.readJSON(path.join(L.root, 'data', 'companies', c.file)).profile?.rank || 1e9}))
+    .sort((a, b) => a.rank - b.rank);
+  for (const {c, rank} of list) {
+    const company = await usable(c.key).catch(() => null);
+    if (!company || !company.short) continue;
+    const facts = L.buildFacts(company);
+    if (facts && facts.chart.length >= 4 && facts.previous && facts.business.length >= 2) return {topic: 'rank', market, rank, facts, company};
+  }
+  throw Error(`${market}에서 조건에 맞는 기업을 찾지 못했어요.`);
+}
+
 async function pickRandom() {
   const recent = new Set(posted.filter(p => p.date >= addDays(date, -90)).map(p => p.key));
   const pool = L.catalog().filter(c => !recent.has(c.key));
@@ -96,7 +116,7 @@ function slidesFor(pick) {
   const prelim = l.preliminary ? ' (잠정)' : '';
   const cover = isEarn
     ? {type: 'cover', chip: pick.fresh ? '새 실적 발표' : '최근 실적 발표', title: f.name, meta: `${f.ticker} · ${f.type}`, subtitle: `${l.label} 실적${prelim}이 공시됐어요. 숫자로 바로 정리해 볼게요.`}
-    : {type: 'cover', chip: '오늘의 기업', title: f.name, meta: `${f.ticker} · ${f.type}`, subtitle: f.short + (/[.다요]$/.test(f.short) ? '' : '예요.')};
+    : {type: 'cover', chip: rankLabel(pick) || '오늘의 기업', title: f.name, meta: `${f.ticker} · ${f.type}`, subtitle: f.short + (/[.다요]$/.test(f.short) ? '' : '예요.')};
   const numbers = {type: 'numbers', heading: isEarn ? '이번 분기 성적표' : '최근 분기 실적', period: `${l.label}${prelim} · 작년 같은 분기와 비교`,
     items: [
       {label: f.labels.sales, value: l.salesText, negative: l.sales < 0, change: f.change?.sales},
@@ -126,7 +146,7 @@ function captions(pick, slides, cards) {
     `${f.labels.sales} ${l.salesText}${f.change ? ` (${f.change.sales.text.replace('작년', '작년 같은 분기')})` : ''}`,
     `${f.labels.op} ${l.opText}${f.change ? ` (${f.change.op.text})` : ''}`,
   ];
-  const head = isEarn ? `[새 실적] ${f.name} ${l.label}${prelim} 실적` : `[오늘의 기업] ${f.name}`;
+  const head = isEarn ? `[새 실적] ${f.name} ${l.label}${prelim} 실적` : `[${rankLabel(pick) || '오늘의 기업'}] ${f.name}`;
   const disclaimer = '※ 전자공시(DART) 자료를 쉽게 정리한 정보이며, 투자 권유가 아닙니다. 투자 판단은 스스로 해 주세요.';
   const card = type => cards[slides.findIndex(sl => sl.type === type)];
   // 네이버 블로그 글: 그림(카드) + 쉬운 설명. 순서대로 붙여넣으면 돼요.
@@ -182,19 +202,19 @@ async function render(pick, dir) {
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'skip=true\n');
     return;
   }
-  let pick = args.topic === 'earnings' ? await pickEarnings() : await pickRandom();
+  let pick = args.topic === 'earnings' ? await pickEarnings() : args.topic === 'random' ? await pickRandom() : await pickByRank();
   if (!pick) { console.log('새로 반영된 실적이 없어 랜덤 기업으로 대신 만들어요.'); pick = await pickRandom(); }
   const id = `${date}-${tag}`, dir = path.join(outRoot, id);
   fs.rmSync(dir, {recursive: true, force: true});
   fs.mkdirSync(dir, {recursive: true});
   const made = await render(pick, dir);
-  const manifest = {id, date, slot, uploadAt: slot === 'extra' ? new Date().toISOString() : `${date}T${L.TIMES[slot]}:00+09:00`, topic: pick.topic, update: pick.update || null,
+  const manifest = {id, date, slot, uploadAt: slot === 'extra' ? new Date().toISOString() : `${date}T${L.TIMES[slot]}:00+09:00`, topic: pick.topic, market: pick.market || null, rank: pick.rank || null, update: pick.update || null,
     facts: pick.facts, slides: made.slides, files: {card: made.card, blog: 'blog.html'},
     text: captions(pick, made.slides, made.card), createdAt: new Date().toISOString()};
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2));
   fs.writeFileSync(path.join(dir, 'blog.html'), blogPage(manifest));
   fs.writeFileSync(path.join(dir, 'blog.txt'), blogText(manifest));
-  console.log(`만들었어요: ${id} · ${pick.facts.name} (${pick.topic === 'earnings' ? '새 실적' : '랜덤 기업'}) · 카드 ${made.card.length}장 · 블로그 글 1개`);
+  console.log(`만들었어요: ${id} · ${pick.facts.name} (${pick.topic === 'earnings' ? '새 실적' : pick.topic === 'rank' ? `${pick.market} 시가총액 ${pick.rank}위` : '랜덤 기업'}) · 카드 ${made.card.length}장 · 블로그 글 1개`);
   console.log(dir);
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `dir=${dir}\nid=${id}\nslot=${slot}\n`);
 })().catch(e => { console.error('만들기 실패:', e.message); process.exit(1); });

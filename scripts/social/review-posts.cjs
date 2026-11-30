@@ -94,7 +94,7 @@ const two = checker('2차 검토 (파일)');
 
 const result = {id: m.id, ok: one.ok && two.ok, reviewedAt: new Date().toISOString(), passes: [one, two].map(c => ({title: c.title, ok: c.ok, items: c.items}))};
 fs.writeFileSync(path.join(dir, 'review.json'), JSON.stringify(result, null, 2));
-const lines = [`## ${m.id} 검토 결과: ${result.ok ? '통과 ✅' : '불합격 ❌ (올리지 않아요)'}`, `${f.name} · ${m.topic === 'earnings' ? '새 실적' : '랜덤 기업'} · ${f.latest.label}`, ''];
+const lines = [`## ${m.id} 검토 결과: ${result.ok ? '통과 ✅' : '불합격 ❌ (올리지 않아요)'}`, `${f.name} · ${m.topic === 'earnings' ? '새 실적' : m.topic === 'rank' ? `${m.market} 시가총액 ${m.rank}위` : '랜덤 기업'} · ${f.latest.label}`, ''];
 for (const c of [one, two]) {
   lines.push(`### ${c.title}: ${c.ok ? '통과' : '불합격'} (${c.items.filter(i => i.ok).length}/${c.items.length})`);
   for (const i of c.items) if (!i.ok || process.env.REVIEW_VERBOSE) lines.push(`- ${i.ok ? '✅' : '❌'} ${i.what}`);
