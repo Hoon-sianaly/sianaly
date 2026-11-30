@@ -187,7 +187,7 @@ async function render(pick, dir) {
   fs.mkdirSync(work, {recursive: true});
   slides.forEach((slide, i) => {
     const html = path.join(work, `card-${i + 1}.html`), png = path.join(work, `card-${i + 1}.png`);
-    fs.writeFileSync(html, slideHTML(slide, 'card', i, slides.length));
+    fs.writeFileSync(html, slideHTML(slide, 'card', i, slides.length, pick.market === 'KOSDAQ' ? 'dark' : 'light'));
     L.screenshot(html, png, width, height);
     if (preview) { fs.copyFileSync(png, path.join(dir, `card-${i + 1}.png`)); card.push(`card-${i + 1}.png`); return; }
     L.ffmpeg(['-i', png, '-q:v', '2', path.join(dir, `card-${i + 1}.jpg`)]);
