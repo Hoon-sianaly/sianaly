@@ -58,6 +58,64 @@
     },
     "annual": [
       {
+        "year": 2022,
+        "sales": 0.065190359336,
+        "op": -0.005430302001,
+        "net": 0.005583620099,
+        "sourceIds": [
+          "dart-2022-annual"
+        ],
+        "dart": {
+          "receipt": "20261201000337",
+          "rawKRW": {
+            "sales": "65190359336",
+            "op": "-5430302001",
+            "net": "5583620099"
+          },
+          "periodBasis": "annual",
+          "accounts": {
+            "sales": [
+              "ifrs-full_Revenue"
+            ],
+            "op": [
+              "dart_OperatingIncomeLoss"
+            ],
+            "net": [
+              "ifrs-full_ProfitLoss"
+            ]
+          }
+        }
+      },
+      {
+        "year": 2023,
+        "sales": 0.087363627712,
+        "op": -0.05747796097,
+        "net": -0.115330071228,
+        "sourceIds": [
+          "dart-2023-annual"
+        ],
+        "dart": {
+          "receipt": "20261201000342",
+          "rawKRW": {
+            "sales": "87363627712",
+            "op": "-57477960970",
+            "net": "-115330071228"
+          },
+          "periodBasis": "annual",
+          "accounts": {
+            "sales": [
+              "ifrs-full_Revenue"
+            ],
+            "op": [
+              "dart_OperatingIncomeLoss"
+            ],
+            "net": [
+              "ifrs-full_ProfitLoss"
+            ]
+          }
+        }
+      },
+      {
         "year": 2024,
         "sales": 0.06737814131,
         "op": -0.052823131512,
@@ -66,7 +124,7 @@
           "dart-2024-annual"
         ],
         "dart": {
-          "receipt": "20250314001189",
+          "receipt": "20261201000348",
           "rawKRW": {
             "sales": "67378141310",
             "op": "-52823131512",
@@ -95,7 +153,7 @@
           "dart-2025-annual"
         ],
         "dart": {
-          "receipt": "20260320000881",
+          "receipt": "20261201000350",
           "rawKRW": {
             "sales": "73226140158",
             "op": "-60354664385",
@@ -237,16 +295,16 @@
     "automaticUpdate": {
       "provider": "OpenDART",
       "scope": "Validated financial statements and explicitly labelled preliminary earnings",
-      "updatedAt": "2026.11.15"
+      "updatedAt": "2026.12.02"
     }
   },
   "sources": [
     {
       "id": "dart-2025-annual",
       "label": "2025년 연간 연결 재무제표 · DART",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000881",
-      "published": "2026.03.20",
-      "verifiedAt": "2026.10.13"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000350",
+      "published": "2026.12.01",
+      "verifiedAt": "2026.12.02"
     },
     {
       "id": "dart-2026-q1",
@@ -265,9 +323,9 @@
     {
       "id": "dart-2024-annual",
       "label": "2024년 연간 연결 재무제표 · DART",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001189",
-      "published": "2025.03.14",
-      "verifiedAt": "2026.10.13"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000348",
+      "published": "2026.12.01",
+      "verifiedAt": "2026.12.02"
     },
     {
       "id": "dart-2025-q2",
@@ -289,6 +347,20 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001064",
       "published": "2026.11.13",
       "verifiedAt": "2026.11.15"
+    },
+    {
+      "id": "dart-2022-annual",
+      "label": "2022년 연간 연결 재무제표 · DART",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000337",
+      "published": "2026.12.01",
+      "verifiedAt": "2026.12.02"
+    },
+    {
+      "id": "dart-2023-annual",
+      "label": "2023년 연간 연결 재무제표 · DART",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000342",
+      "published": "2026.12.01",
+      "verifiedAt": "2026.12.02"
     }
   ],
   "sectionSourceIds": {
