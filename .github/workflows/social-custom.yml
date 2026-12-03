@@ -23,7 +23,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60 # 메타 요청 한도에 걸리면 5분씩 쉬었다 다시 해서 넉넉히
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

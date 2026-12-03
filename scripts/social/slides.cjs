@@ -8,10 +8,13 @@ const FORMATS = {
 };
 const symbol = 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(root, 'sianaly-symbol.svg')).toString('base64');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+// **굵게** 표시만 허용하고 나머지는 글자 그대로 보여 줘요.
+const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
 const dirClass = c => c ? `chg ${c.dir}` : 'chg';
 // 두 가지 디자인: light = 흰 바탕에 파랑·남색 (코스피), dark = 남색 바탕 (코스닥)
 const BARS = {
   light: {neg: '#f4b8ba', negLast: '#e5484d', pos: '#b8d3f4', posLast: '#1f6fe5', zero: 'rgba(11,37,69,.22)'},
+  news: {neg: '#e6b3ad', negLast: '#a3201a', pos: '#c9c2b4', posLast: '#1a1a1a', zero: 'rgba(0,0,0,.25)'},
   dark: {neg: '#a54b5a', negLast: '#ff6b6b', pos: '#3a5f8f', posLast: '#43a5f5', zero: 'rgba(255,255,255,.28)'},
 };
 
@@ -40,14 +43,20 @@ function barChart(series, width, theme) {
 function body(slide, format, theme) {
   const chartWidth = 856; // 본문 폭에서 상자 안쪽 여백(24px×2)을 뺀 값
   switch (slide.type) {
-    case 'cover': return `<div class="chip">${esc(slide.chip)}</div><h1 class="big">${esc(slide.title)}</h1>`
-      + `<div class="meta">${esc(slide.meta)}</div><p class="lead">${esc(slide.subtitle)}</p>`;
+    // 기사형(news) 표지: 위에 사진을 크게, 아래에 제목·요약·이름줄
+    case 'cover': if (theme === 'news') return (slide.photoSrc ? `<figure class="photo"><img src="${slide.photoSrc}" alt="" style="object-position:${esc(slide.photoPosition || 'center 25%')}"><figcaption>${esc(slide.photoCredit)}</figcaption></figure>` : '')
+      + `<h1 class="big">${rich(slide.title)}</h1><p class="lead">${rich(slide.subtitle)}</p>` + (slide.meta ? `<div class="meta">${esc(slide.meta)}</div>` : '');
+      return `<div class="chip">${esc(slide.chip)}</div><h1 class="big${slide.title.length > 12 ? ' long' : ''}">${rich(slide.title)}</h1>`
+      + `<div class="meta">${esc(slide.meta)}</div><p class="lead">${rich(slide.subtitle)}</p>`;
     case 'list': return `<h2>${esc(slide.heading)}</h2><ol class="list">${slide.items.map((it, i) => `<li><span class="n">${i + 1}</span><div><b>${esc(it.name)}</b>${it.desc ? `<p>${esc(it.desc)}</p>` : ''}</div></li>`).join('')}</ol>`;
     case 'numbers': return `<h2>${esc(slide.heading)}</h2><div class="period">${esc(slide.period)}</div>`
       + slide.items.map(it => `<div class="num"><div class="nl">${esc(it.label)}</div><div class="nv${it.negative ? ' neg' : ''}">${esc(it.value)}</div>`
         + (it.change ? `<div class="${dirClass(it.change)}">${esc(it.change.text)}</div>` : '') + `</div>`).join('')
       + (slide.note ? `<p class="note">${esc(slide.note)}</p>` : '');
     case 'chart': return `<h2>${esc(slide.heading)}</h2>` + slide.series.map(s => barChart(s, chartWidth, theme)).join('') + (slide.note ? `<p class="note">${esc(slide.note)}</p>` : '');
+    // 인물·뉴스 카드용: 제목 + 짧은 문단 몇 개 (이야기형)
+    case 'story': return (slide.kicker ? `<div class="kicker">${esc(slide.kicker)}</div>` : '') + `<h2>${rich(slide.heading)}</h2>`
+      + `<div class="story">${slide.paragraphs.map(p => `<p>${rich(p)}</p>`).join('')}</div>` + (slide.ask ? `<p class="ask">${rich(slide.ask)}</p>` : '');
     // 인물·뉴스 카드용: 항목: 값 표 (예: 출생 1930년 / 회사 버크셔 해서웨이)
     case 'facts': return `<h2>${esc(slide.heading)}</h2><dl class="facts">${slide.items.map(it => `<div><dt>${esc(it.label)}</dt><dd>${esc(it.value)}</dd></div>`).join('')}</dl>`
       + (slide.note ? `<p class="note">${esc(slide.note)}</p>` : '');
@@ -63,6 +72,9 @@ function body(slide, format, theme) {
 const COMMON_CSS = `.facts{display:flex;flex-direction:column;gap:0;border-top:2px solid currentColor;border-color:rgba(127,150,190,.35)}
 .facts div{display:flex;gap:28px;padding:26px 4px;border-bottom:2px solid rgba(127,150,190,.25)}
 .facts dt{flex:none;width:220px;font-size:34px;font-weight:700;opacity:.65}.facts dd{font-size:40px;font-weight:800;line-height:1.35}
+h1.big.long{font-size:78px;line-height:1.22}.kicker{font-size:32px;font-weight:800;opacity:.6;letter-spacing:.02em}
+.story{display:flex;flex-direction:column;gap:30px}.story p{font-size:40px;line-height:1.55;font-weight:500}
+.story strong,h1 strong,.ask strong{font-weight:900}.ask{font-size:46px;line-height:1.45;font-weight:800;border-radius:24px;padding:30px 34px;background:rgba(67,165,245,.14)}
 blockquote{font-size:60px;line-height:1.4;font-weight:900}.by{font-size:36px;font-weight:700;opacity:.7}`;
 
 const CSS_LIGHT = f => `*{box-sizing:border-box;margin:0;padding:0}
@@ -96,6 +108,7 @@ svg .p{font-size:25px;fill:#8aa0bd}svg .p.last{fill:#0b2a5c;font-weight:800}
 .msg{font-size:58px;line-height:1.45;font-weight:800;color:#0b2a5c}
 h2.out{font-size:76px;white-space:pre-line}.url{font-size:62px;font-weight:900;color:#1f6fe5}
 .note{font-size:28px;line-height:1.5;color:#8aa0bd}
+.story strong,h1 strong{color:#1f6fe5}.story p{color:#33476a}
 `;
 const CSS_DARK = f => `*{box-sizing:border-box;margin:0;padding:0}
 html,body{width:${f.width}px;height:${f.height}px;overflow:hidden}
@@ -127,6 +140,35 @@ svg .p{font-size:25px;fill:rgba(255,255,255,.6)}svg .p.last{fill:#fff;font-weigh
 .msg{font-size:58px;line-height:1.45;font-weight:800}
 h2.out{font-size:76px;white-space:pre-line}.url{font-size:62px;font-weight:900;color:#43a5f5}
 .note{font-size:28px;line-height:1.5;color:rgba(255,255,255,.55)}
+.story strong,h1 strong{color:#7cc4ff}.story p{color:rgba(255,255,255,.9)}
+`;
+
+// 미국 잡지 기사 느낌: 미색 종이, 명조(세리프) 글씨, 검은 줄, 로고 없음
+const CSS_NEWS = f => `*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:${f.width}px;height:${f.height}px;overflow:hidden}
+body{font-family:'Noto Serif CJK KR','Noto Serif KR','Batang',serif;color:#1a1a1a;background:#f7f4ec;
+ padding:64px 84px 64px;display:flex;flex-direction:column;letter-spacing:-.025em;word-break:keep-all}
+header{display:flex;align-items:baseline;justify-content:space-between;border-bottom:6px double #1a1a1a;padding-bottom:18px;
+ font-family:'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif;font-size:26px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+header .pg{font-weight:500;letter-spacing:.08em;color:#6b6457}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:30px;padding:36px 0 30px}
+main.cover{justify-content:flex-start;gap:26px;padding-top:30px}
+footer{font-family:'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif;font-size:22px;color:#7a7264;display:flex;justify-content:space-between;border-top:2px solid #1a1a1a;padding-top:16px;letter-spacing:0}
+.photo{margin:0 -84px;position:relative}.photo img{display:block;width:1080px;height:600px;object-fit:cover;filter:grayscale(.15) contrast(1.03)}
+.photo figcaption{font-family:'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif;font-size:19px;color:#7a7264;text-align:right;padding:8px 84px 0;letter-spacing:0}
+h1.big{font-size:64px;line-height:1.3;font-weight:700}
+h1 strong{font-weight:900;box-shadow:inset 0 -.22em 0 rgba(196,40,30,.22)}
+.lead{font-size:33px;line-height:1.55;color:#4a453b}
+.meta{font-family:'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif;font-size:24px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#a3201a}
+.kicker{font-family:'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif;font-size:26px;font-weight:700;letter-spacing:.18em;color:#a3201a;opacity:1}
+h2{font-size:62px;line-height:1.28;font-weight:700;padding-bottom:28px;border-bottom:2px solid #1a1a1a}
+.story{display:flex;flex-direction:column;gap:28px}.story p{font-size:37px;line-height:1.68;color:#2a2722}
+.story strong{font-weight:800;color:#1a1a1a;box-shadow:inset 0 -.28em 0 rgba(196,40,30,.16)}
+.ask{font-size:42px;line-height:1.5;font-weight:700;background:none;border-radius:0;border-top:6px solid #1a1a1a;border-bottom:2px solid #1a1a1a;padding:30px 0;margin-top:10px}
+.ask::before{content:'“';display:block;font-size:110px;line-height:.6;color:#a3201a;height:46px}
+.note{font-size:26px;line-height:1.5;color:#7a7264}
+.facts dt{font-size:30px}.facts dd{font-size:36px}
+blockquote{font-size:56px;line-height:1.45;font-weight:700}.by{font-size:30px;color:#6b6457}
 `;
 
 // opts.source: 아래쪽 "자료:" 글자 (기본은 전자공시)
@@ -134,10 +176,12 @@ function slideHTML(slide, format, index, total, theme = 'light', opts = {}) {
   if (!BARS[theme]) throw Error('알 수 없는 디자인: ' + theme);
   const f = FORMATS[format];
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
-${theme === 'dark' ? CSS_DARK(f) : CSS_LIGHT(f)}${COMMON_CSS}</style></head><body>
-<header><img src="${symbol}" alt=""><span>SIANALY</span><span class="pg">${index + 1} / ${total}</span></header>
-<main>${body(slide, format, theme)}</main>
-<footer><span>자료: ${esc(opts.source || '전자공시(DART)')} · ${esc(SITE)}</span><span>투자 권유 아님</span></footer>
+${theme === 'news' ? COMMON_CSS + CSS_NEWS(f) : (theme === 'dark' ? CSS_DARK(f) : CSS_LIGHT(f)) + COMMON_CSS}</style></head><body>
+${theme === 'news'
+  ? `<header><span>${esc(opts.section || 'Profile')}</span><span class="pg">${String(index + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}</span></header>`
+  : `<header><img src="${symbol}" alt=""><span>SIANALY</span><span class="pg">${index + 1} / ${total}</span></header>`}
+<main${slide.type === 'cover' && theme === 'news' ? ' class="cover"' : ''}>${body(slide, format, theme)}</main>
+<footer><span>자료: ${esc(opts.source || '전자공시(DART)')}${theme === 'news' ? '' : ' · ' + esc(SITE)}</span><span>투자 권유 아님</span></footer>
 <script>addEventListener('load',()=>{const b=document.body;b.setAttribute('data-fit',b.scrollHeight<=b.clientHeight+1&&b.scrollWidth<=b.clientWidth+1?'ok':'over')})</script>
 </body></html>`;
 }
