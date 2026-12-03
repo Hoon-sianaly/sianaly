@@ -57,7 +57,9 @@ async function usable(key) {
 const rankLabel = pick => pick.topic === 'rank' ? `${pick.market === 'KOSDAQ' ? '코스닥' : '코스피'} 시가총액 ${pick.rank}위` : null;
 async function pickByRank() {
   const market = slot === 'evening' ? 'KOSDAQ' : 'KOSPI';
-  const done = new Set(posted.filter(p => p.reviewOk !== false && (p.uploaded || p.instagram)).map(p => p.key));
+  // 올리기를 시도한 기업은 다 건너뛰어요. 메타가 "실패"라고 답해도 실제로는 올라간 적이 많아서,
+  // 시도만 보고 넘어가야 같은 기업(삼성전자 등)이 매일 반복되지 않아요.
+  const done = new Set(posted.filter(p => p.reviewOk !== false && p.key).map(p => p.key));
   const list = L.catalog().filter(c => c.market === market && !done.has(c.key))
     .map(c => ({c, rank: L.readJSON(path.join(L.root, 'data', 'companies', c.file)).profile?.rank || 1e9}))
     .sort((a, b) => a.rank - b.rank);
@@ -197,8 +199,9 @@ async function render(pick, dir) {
 }
 
 (async () => {
-  if (posted.some(p => p.id === `${date}-${tag}` && p.uploaded) && !args.force) {
-    console.log(`${date}-${tag}은 이미 올렸어요. 다시 만들지 않아요 (--force로 강제 가능).`);
+  // 같은 시간대(아침·저녁)는 하루 한 번만 시도해요. 클라우드플레어와 GitHub 예비 예약이 둘 다 돌아도 두 번 올라가지 않게요.
+  if (posted.some(p => p.id === `${date}-${tag}` && p.reviewOk !== false) && !args.force) {
+    console.log(`${date}-${tag}은 이미 올렸거나 올리기를 시도했어요. 다시 만들지 않아요 (--force로 강제 가능).`);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'skip=true\n');
     return;
   }
