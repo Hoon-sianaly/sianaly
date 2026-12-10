@@ -1,7 +1,7 @@
 {
   "disclosures": {
     "schemaVersion": 1,
-    "scannedThrough": "2026-12-09",
+    "scannedThrough": "2026-12-10",
     "pending": [
       {
         "id": "toolgen/2026/11012",
@@ -113,6 +113,14 @@
         "report": "11011",
         "receipt": "20261125000675",
         "title": "[첨부정정]사업보고서 (2025.12)"
+      },
+      {
+        "id": "chungdamglobal/2026/11014",
+        "key": "chungdamglobal",
+        "year": 2026,
+        "report": "11014",
+        "receipt": "20261210000121",
+        "title": "[기재정정]분기보고서 (2026.09)"
       }
     ],
     "reviewQueue": [
@@ -3200,6 +3208,22 @@
         "kind": "preliminary",
         "receipt": "20261209800624",
         "title": "영업(잠정)실적(공정공시)              ",
+        "reason": "Earnings period is not a completed calendar quarter/year"
+      },
+      {
+        "id": "kogas/preliminary/20261210800127",
+        "key": "kogas",
+        "kind": "preliminary",
+        "receipt": "20261210800127",
+        "title": "영업(잠정)실적(공정공시)              ",
+        "reason": "Earnings reporting basis mismatch"
+      },
+      {
+        "id": "orion/preliminary/20261210800165",
+        "key": "orion",
+        "kind": "preliminary",
+        "receipt": "20261210800165",
+        "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
         "reason": "Earnings period is not a completed calendar quarter/year"
       }
     ],
@@ -6509,7 +6533,9 @@
       "shinsegae/preliminary/20261209800511": "20261209800511",
       "gwangjushinsegae/preliminary/20261209800624": "20261209800624",
       "chaaihealthcare/2026/11012": "20261209000359",
-      "daechang/2024/11011": "20261209000243"
+      "daechang/2024/11011": "20261209000243",
+      "kogas/preliminary/20261210800127": "20261210800127",
+      "orion/preliminary/20261210800165": "20261210800165"
     },
     "scanVersion": 2,
     "reviewHistory": [
