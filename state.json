@@ -7445,5 +7445,943 @@
         "report": "data/dart-review-20261106.json"
       }
     ]
+  },
+  "publication": {
+    "commit": "0c3ffe47185a6efdce8a2230b0e9169cfbf340c9",
+    "candidate": {
+      "schemaVersion": 1,
+      "status": "validated",
+      "baseSha": "480d7ad237c5dee532611e09ef4ee13179fd6882",
+      "asOf": "2026-12-15",
+      "checkedAt": "2026-12-15T13:59:24.718Z",
+      "strategy": "new-disclosures",
+      "stats": {
+        "listRequests": 24,
+        "listedFilings": 29,
+        "targetIssuers": 22,
+        "financialRequests": 38,
+        "pendingJobs": 38,
+        "reviewItems": 361,
+        "reviewedItemsClosed": 0
+      },
+      "results": [
+        {
+          "key": "lghellovision",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "lghellovision/preliminary/20261104800154",
+              "key": "lghellovision",
+              "kind": "preliminary",
+              "receipt": "20261104800154",
+              "title": "[첨부정정]연결재무제표기준영업(잠정)실적(공정공시)              ",
+              "reason": "Official earnings document unavailable"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "devicekorea",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "devicekorea/2026/11014",
+              "key": "devicekorea",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261112000020",
+              "title": "분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "dongkuksc",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "dongkuksc/2026/11014",
+              "key": "dongkuksc",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261112000340",
+              "title": "분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "withtech",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "withtech/2026/11012",
+              "key": "withtech",
+              "year": 2026,
+              "report": "11012",
+              "receipt": "20261112000288",
+              "title": "[첨부정정]반기보고서 (2026.06)",
+              "reason": "Financial API receipt is older than the filing or published data"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "inzisoft",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "inzisoft/2026/11014",
+              "key": "inzisoft",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261112000586",
+              "title": "분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "glpharmtech",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "glpharmtech/2026/11014",
+              "key": "glpharmtech",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261113000746",
+              "title": "[기재정정]분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "toolgen",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "toolgen/2026/11012",
+              "key": "toolgen",
+              "year": 2026,
+              "report": "11012",
+              "receipt": "20261023000304",
+              "title": "[기재정정]반기보고서 (2026.06)",
+              "reason": "Financial API receipt is older than the filing or published data"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "kbiolabs",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "kbiolabs/2026/11014",
+              "key": "kbiolabs",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261113001239",
+              "title": "분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "coxem",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "coxem/2026/11014",
+              "key": "coxem",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261113001481",
+              "title": "분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "kyungdongcitygas",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "kyungdongcitygas/2026/11014",
+              "key": "kyungdongcitygas",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261116000062",
+              "title": "분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "koreaspecialsteel",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "koreaspecialsteel/2026/11014",
+              "key": "koreaspecialsteel",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261116002092",
+              "title": "[첨부정정]분기보고서 (2026.09)",
+              "reason": "Financial API receipt is older than the filing or published data"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "sangbo",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "sangbo/2026/11014",
+              "key": "sangbo",
+              "year": 2026,
+              "report": "11014",
+              "receipt": "20261116001222",
+              "title": "분기보고서 (2026.09)",
+              "reason": "Financial API not ready"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "medpacto",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "medpacto/2025/11011",
+              "key": "medpacto",
+              "year": 2025,
+              "report": "11011",
+              "receipt": "20261125000675",
+              "title": "[첨부정정]사업보고서 (2025.12)",
+              "reason": "Financial API receipt is older than the filing or published data"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "hyundaiwia",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "hyundaiwia/preliminary/20261210800670",
+              "key": "hyundaiwia",
+              "kind": "preliminary",
+              "receipt": "20261210800670",
+              "title": "[첨부정정]연결재무제표기준영업(잠정)실적(공정공시)              ",
+              "reason": "Official earnings document unavailable"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "kb",
+          "status": "error",
+          "reason": "Uncalibrated existing values require review"
+        },
+        {
+          "key": "jeilmns",
+          "status": "review",
+          "receipts": [
+            {
+              "id": "jeilmns/2025/11011",
+              "key": "jeilmns",
+              "year": 2025,
+              "report": "11011",
+              "receipt": "20261214000488",
+              "title": "[기재정정]사업보고서 (2025.12)"
+            }
+          ],
+          "reason": "New report retained for review; existing values preserved"
+        },
+        {
+          "key": "dydukyang",
+          "status": "pending",
+          "changes": [],
+          "pending": [
+            {
+              "id": "dydukyang/2024/11011",
+              "key": "dydukyang",
+              "year": 2024,
+              "report": "11011",
+              "receipt": "20261211000633",
+              "title": "[첨부정정]사업보고서 (2024.12)",
+              "reason": "Financial API receipt is older than the filing or published data"
+            }
+          ],
+          "held": []
+        },
+        {
+          "key": "tsi",
+          "status": "changed",
+          "changes": [
+            {
+              "year": 2026,
+              "quarter": 3,
+              "receipt": "20261215000162",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 0.098589721974,
+                  "after": 0.098589721974
+                },
+                {
+                  "field": "op",
+                  "before": 0.005179592816,
+                  "after": 0.005179592816
+                }
+              ]
+            }
+          ],
+          "pending": [],
+          "held": []
+        },
+        {
+          "key": "samji",
+          "status": "changed",
+          "changes": [
+            {
+              "year": 2026,
+              "quarter": 1,
+              "receipt": "20261215000263",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 1.904436094238,
+                  "after": 1.904436094238
+                },
+                {
+                  "field": "op",
+                  "before": 0.334208579274,
+                  "after": 0.334208579274
+                }
+              ]
+            },
+            {
+              "year": 2026,
+              "quarter": 2,
+              "receipt": "20261215000273",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 2.69037822573,
+                  "after": 2.69037822573
+                },
+                {
+                  "field": "op",
+                  "before": 0.158401255463,
+                  "after": 0.158401255463
+                }
+              ]
+            },
+            {
+              "year": 2026,
+              "quarter": 3,
+              "receipt": "20261215000282",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 2.88196186573,
+                  "after": 2.88196186573
+                },
+                {
+                  "field": "op",
+                  "before": 0.09051921448,
+                  "after": 0.09051921448
+                }
+              ]
+            }
+          ],
+          "pending": [],
+          "held": []
+        },
+        {
+          "key": "kiwoom",
+          "status": "changed",
+          "changes": [
+            {
+              "year": 2025,
+              "quarter": null,
+              "receipt": "20261215000482",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 2.396215534912,
+                  "after": 2.396215534912
+                },
+                {
+                  "field": "op",
+                  "before": 1.488239956012,
+                  "after": 1.488239956012
+                },
+                {
+                  "field": "net",
+                  "before": 1.114974212697,
+                  "after": 1.114974212697
+                }
+              ]
+            },
+            {
+              "year": 2026,
+              "quarter": 2,
+              "receipt": "20261215000484",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 1.133889695856,
+                  "after": 1.133889695856
+                },
+                {
+                  "field": "op",
+                  "before": 0.788949832477,
+                  "after": 0.788949832477
+                }
+              ]
+            }
+          ],
+          "pending": [],
+          "held": []
+        },
+        {
+          "key": "tstrillion",
+          "status": "changed",
+          "changes": [
+            {
+              "year": 2025,
+              "quarter": null,
+              "receipt": "20261215000326",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 0.026033520171,
+                  "after": 0.025086872532
+                },
+                {
+                  "field": "op",
+                  "before": 0.000025672167,
+                  "after": 0.000025672167
+                },
+                {
+                  "field": "net",
+                  "before": -0.002008590829,
+                  "after": -0.002008590829
+                }
+              ]
+            }
+          ],
+          "pending": [],
+          "held": []
+        },
+        {
+          "key": "samt",
+          "status": "changed",
+          "changes": [
+            {
+              "year": 2023,
+              "quarter": 1,
+              "receipt": "20261215000231",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 0.483795055937
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.012878926715
+                }
+              ]
+            },
+            {
+              "year": 2023,
+              "quarter": 2,
+              "receipt": "20261215000233",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 0.490069846669
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.012658185213
+                }
+              ]
+            },
+            {
+              "year": 2023,
+              "quarter": 3,
+              "receipt": "20261215000235",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 0.541150642631
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.015057241856
+                }
+              ]
+            },
+            {
+              "year": 2023,
+              "quarter": null,
+              "receipt": "20261215000236",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 2.145067678998
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.05354264195
+                },
+                {
+                  "field": "net",
+                  "before": null,
+                  "after": 0.032941534857
+                }
+              ]
+            },
+            {
+              "year": 2024,
+              "quarter": 1,
+              "receipt": "20261215000238",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 0.689913749968
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.021492992682
+                }
+              ]
+            },
+            {
+              "year": 2024,
+              "quarter": 2,
+              "receipt": "20261215000240",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 0.718130680818
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.01486403677
+                }
+              ]
+            },
+            {
+              "year": 2024,
+              "quarter": 3,
+              "receipt": "20261215000242",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 0.734084883617
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.014709472215
+                }
+              ]
+            },
+            {
+              "year": 2024,
+              "quarter": null,
+              "receipt": "20261215000243",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 2.889473317092,
+                  "after": 2.889473317092
+                },
+                {
+                  "field": "op",
+                  "before": 0.067370165204,
+                  "after": 0.067370165204
+                },
+                {
+                  "field": "net",
+                  "before": 0.054362021237,
+                  "after": 0.054362021237
+                }
+              ]
+            },
+            {
+              "year": 2025,
+              "quarter": 1,
+              "receipt": "20261215000244",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 0.764364570949
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.019538257149
+                }
+              ]
+            },
+            {
+              "year": 2025,
+              "quarter": 2,
+              "receipt": "20261215000246",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 0.918010552994,
+                  "after": 0.918010552994
+                },
+                {
+                  "field": "op",
+                  "before": 0.022251510416,
+                  "after": 0.022251510416
+                }
+              ]
+            },
+            {
+              "year": 2025,
+              "quarter": 3,
+              "receipt": "20261215000247",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": null,
+                  "after": 1.028642523522
+                },
+                {
+                  "field": "op",
+                  "before": null,
+                  "after": 0.027157729967
+                }
+              ]
+            },
+            {
+              "year": 2025,
+              "quarter": null,
+              "receipt": "20261215000250",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 3.756594166603,
+                  "after": 3.756594166603
+                },
+                {
+                  "field": "op",
+                  "before": 0.113901010756,
+                  "after": 0.113901010756
+                },
+                {
+                  "field": "net",
+                  "before": 0.075829307017,
+                  "after": 0.075829307017
+                }
+              ]
+            },
+            {
+              "year": 2026,
+              "quarter": 1,
+              "receipt": "20261215000251",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 1.795378702839,
+                  "after": 1.795378702839
+                },
+                {
+                  "field": "op",
+                  "before": 0.32730293254,
+                  "after": 0.32730293254
+                }
+              ]
+            },
+            {
+              "year": 2026,
+              "quarter": 2,
+              "receipt": "20261215000252",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 2.580464421806,
+                  "after": 2.580464421806
+                },
+                {
+                  "field": "op",
+                  "before": 0.147642182848,
+                  "after": 0.147642182848
+                }
+              ]
+            },
+            {
+              "year": 2026,
+              "quarter": 3,
+              "receipt": "20261215000254",
+              "fields": [
+                {
+                  "field": "sales",
+                  "before": 2.781284102224,
+                  "after": 2.781284102224
+                },
+                {
+                  "field": "op",
+                  "before": 0.086342624142,
+                  "after": 0.086342624142
+                }
+              ]
+            }
+          ],
+          "pending": [],
+          "held": []
+        }
+      ],
+      "ready": [
+        {
+          "id": "tsi/2026/11014",
+          "key": "tsi",
+          "year": 2026,
+          "report": "11014",
+          "receipt": "20261215000162",
+          "title": "[기재정정]분기보고서 (2026.09)"
+        },
+        {
+          "id": "samji/2026/11013",
+          "key": "samji",
+          "year": 2026,
+          "report": "11013",
+          "receipt": "20261215000263",
+          "title": "[기재정정]분기보고서 (2026.03)"
+        },
+        {
+          "id": "samji/2026/11012",
+          "key": "samji",
+          "year": 2026,
+          "report": "11012",
+          "receipt": "20261215000273",
+          "title": "[기재정정]반기보고서 (2026.06)"
+        },
+        {
+          "id": "samji/2026/11014",
+          "key": "samji",
+          "year": 2026,
+          "report": "11014",
+          "receipt": "20261215000282",
+          "title": "[기재정정]분기보고서 (2026.09)"
+        },
+        {
+          "id": "kiwoom/2025/11011",
+          "key": "kiwoom",
+          "year": 2025,
+          "report": "11011",
+          "receipt": "20261215000482",
+          "title": "[기재정정]사업보고서 (2025.12)"
+        },
+        {
+          "id": "kiwoom/2026/11012",
+          "key": "kiwoom",
+          "year": 2026,
+          "report": "11012",
+          "receipt": "20261215000484",
+          "title": "[기재정정]반기보고서 (2026.06)"
+        },
+        {
+          "id": "tstrillion/2025/11011",
+          "key": "tstrillion",
+          "year": 2025,
+          "report": "11011",
+          "receipt": "20261215000326",
+          "title": "[기재정정]사업보고서 (2025.12)"
+        },
+        {
+          "id": "samt/2023/11013",
+          "key": "samt",
+          "year": 2023,
+          "report": "11013",
+          "receipt": "20261215000231",
+          "title": "[기재정정]분기보고서 (2023.03)"
+        },
+        {
+          "id": "samt/2023/11012",
+          "key": "samt",
+          "year": 2023,
+          "report": "11012",
+          "receipt": "20261215000233",
+          "title": "[기재정정]반기보고서 (2023.06)"
+        },
+        {
+          "id": "samt/2023/11014",
+          "key": "samt",
+          "year": 2023,
+          "report": "11014",
+          "receipt": "20261215000235",
+          "title": "[기재정정]분기보고서 (2023.09)"
+        },
+        {
+          "id": "samt/2023/11011",
+          "key": "samt",
+          "year": 2023,
+          "report": "11011",
+          "receipt": "20261215000236",
+          "title": "[기재정정]사업보고서 (2023.12)"
+        },
+        {
+          "id": "samt/2024/11013",
+          "key": "samt",
+          "year": 2024,
+          "report": "11013",
+          "receipt": "20261215000238",
+          "title": "[기재정정]분기보고서 (2024.03)"
+        },
+        {
+          "id": "samt/2024/11012",
+          "key": "samt",
+          "year": 2024,
+          "report": "11012",
+          "receipt": "20261215000240",
+          "title": "[기재정정]반기보고서 (2024.06)"
+        },
+        {
+          "id": "samt/2024/11014",
+          "key": "samt",
+          "year": 2024,
+          "report": "11014",
+          "receipt": "20261215000242",
+          "title": "[기재정정]분기보고서 (2024.09)"
+        },
+        {
+          "id": "samt/2024/11011",
+          "key": "samt",
+          "year": 2024,
+          "report": "11011",
+          "receipt": "20261215000243",
+          "title": "[기재정정]사업보고서 (2024.12)"
+        },
+        {
+          "id": "samt/2025/11013",
+          "key": "samt",
+          "year": 2025,
+          "report": "11013",
+          "receipt": "20261215000244",
+          "title": "[기재정정]분기보고서 (2025.03)"
+        },
+        {
+          "id": "samt/2025/11012",
+          "key": "samt",
+          "year": 2025,
+          "report": "11012",
+          "receipt": "20261215000246",
+          "title": "[기재정정]반기보고서 (2025.06)"
+        },
+        {
+          "id": "samt/2025/11014",
+          "key": "samt",
+          "year": 2025,
+          "report": "11014",
+          "receipt": "20261215000247",
+          "title": "[기재정정]분기보고서 (2025.09)"
+        },
+        {
+          "id": "samt/2025/11011",
+          "key": "samt",
+          "year": 2025,
+          "report": "11011",
+          "receipt": "20261215000250",
+          "title": "[기재정정]사업보고서 (2025.12)"
+        },
+        {
+          "id": "samt/2026/11013",
+          "key": "samt",
+          "year": 2026,
+          "report": "11013",
+          "receipt": "20261215000251",
+          "title": "[기재정정]분기보고서 (2026.03)"
+        },
+        {
+          "id": "samt/2026/11012",
+          "key": "samt",
+          "year": 2026,
+          "report": "11012",
+          "receipt": "20261215000252",
+          "title": "[기재정정]반기보고서 (2026.06)"
+        },
+        {
+          "id": "samt/2026/11014",
+          "key": "samt",
+          "year": 2026,
+          "report": "11014",
+          "receipt": "20261215000254",
+          "title": "[기재정정]분기보고서 (2026.09)"
+        }
+      ],
+      "files": [
+        {
+          "path": "data/companies/kiwoom.json",
+          "content": "{\n  \"schemaVersion\": 1,\n  \"profile\": {\n    \"key\": \"kiwoom\",\n    \"rank\": 87,\n    \"name\": \"키움증권\",\n    \"ticker\": \"039490\",\n    \"type\": \"증권 기업\"\n  },\n  \"overview\": {\n    \"short\": \"온라인 증권 중개·기업금융과 금융상품 운용 사업을 하는 회사\",\n    \"summary\": \"온라인 증권 중개·기업금융과 금융상품 운용 사업을 하는 회사입니다. 개인 투자자의 국내외 거래 활동이 수수료 수입을 바꿉니다.\",\n    \"takeaways\": [\n      \"온라인 증권 중개·기업금융과 금융상품 운용 사업을 하는 회사입니다.\",\n      \"증권 중개: 개인·기관의 국내외 증권 거래를 중개합니다.\",\n      \"기업금융: 기업 자금조달·증권 인수·자문을 수행합니다.\",\n      \"운용·그룹: 금융상품 운용과 연결 금융 자회사 사업을 운영합니다.\",\n      \"개인 투자자의 국내외 거래 활동이 수수료 수입을 바꿉니다.\"\n    ],\n    \"business\": [\n      {\n        \"name\": \"증권 중개\",\n        \"desc\": \"개인·기관의 국내외 증권 거래를 중개합니다.\"\n      },\n      {\n        \"name\": \"기업금융\",\n        \"desc\": \"기업 자금조달·증권 인수·자문을 수행합니다.\"\n      },\n      {\n        \"name\": \"운용·그룹\",\n        \"desc\": \"금융상품 운용과 연결 금융 자회사 사업을 운영합니다.\"\n      }\n    ],\n    \"drivers\": [\n      {\n        \"title\": \"거래대금\",\n        \"desc\": \"개인 투자자의 국내외 거래 활동이 수수료 수입을 바꿉니다.\"\n      },\n      {\n        \"title\": \"운용·금리\",\n        \"desc\": \"금리·주가와 금융상품 운용 손익을 봐야 합니다.\"\n      },\n      {\n        \"title\": \"신용 위험\",\n        \"desc\": \"고객 신용공여·기업금융 자산의 건전성을 확인해야 합니다.\"\n      }\n    ],\n    \"financialNote\": \"연결 기준입니다. 판관비 차감 전 영업손익은 영업이익에 판매비와관리비를 더한 계산 지표이며 금융상품 매매 총액·제조업 매출과 구분합니다. 연결 기준입니다. 연간은 2025년 사업보고서, 분기는 2026년 반기보고서 수치를 사용합니다. 분기는 누적이 아닌 각 3개월 실적입니다.\",\n    \"quarterlyNote\": \"2분기는 반기보고서의 3개월 실적입니다. 1분기는 같은 보고서의 반기 누적에서 2분기를 차감해 비교 기준을 맞췄습니다.\"\n  },\n  \"market\": {\n    \"price\": \"247,000원\",\n    \"marketCap\": \"6.5조원\",\n    \"date\": \"2026.10.07\",\n    \"asOf\": \"2026.10.07 19:25 KST\"\n  },\n  \"financials\": {\n    \"unit\": \"KRW_trillion\",\n    \"basis\": \"consolidated\",\n    \"verification\": {\n      \"status\": \"verified\",\n      \"verifiedAt\": \"2026.10.07\"\n    },\n    \"annual\": [\n      {\n        \"year\": 2024,\n        \"sales\": 1.845937356277,\n        \"op\": 1.098240303737,\n        \"sourceIds\": [\n          \"annual\"\n        ]\n      },\n      {\n        \"year\": 2025,\n        \"sales\": 2.396215534912,\n        \"op\": 1.488239956012,\n        \"sourceIds\": [\n          \"dart-2025-annual\"\n        ],\n        \"net\": 1.114974212697,\n        \"dart\": {\n          \"receipt\": \"20261215000482\",\n          \"rawKRW\": {\n            \"sales\": \"2396215534912\",\n            \"op\": \"1488239956012\",\n            \"net\": \"1114974212697\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\",\n              \"ifrs-full_SellingGeneralAndAdministrativeExpense\"\n            ],\n            \"op\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"quarterly\": [\n      {\n        \"year\": 2025,\n        \"quarter\": 1,\n        \"sales\": 0.524473188803,\n        \"op\": 0.325455512151,\n        \"sourceIds\": [\n          \"q2\"\n        ]\n      },\n      {\n        \"year\": 2025,\n        \"quarter\": 2,\n        \"sales\": 0.614992389391,\n        \"op\": 0.408296706768,\n        \"sourceIds\": [\n          \"dart-2025-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20250811000522\",\n          \"rawKRW\": {\n            \"sales\": \"614992389391\",\n            \"op\": \"408296706768\",\n            \"net\": \"310133146638\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\",\n              \"ifrs-full_SellingGeneralAndAdministrativeExpense\"\n            ],\n            \"op\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 1,\n        \"sales\": 0.867579407757,\n        \"op\": 0.621220617372,\n        \"sourceIds\": [\n          \"dart-2026-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260513000684\",\n          \"rawKRW\": {\n            \"sales\": \"867579407757\",\n            \"op\": \"621220617372\",\n            \"net\": \"477398960175\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\",\n              \"ifrs-full_SellingGeneralAndAdministrativeExpense\"\n            ],\n            \"op\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 2,\n        \"sales\": 1.133889695856,\n        \"op\": 0.788949832477,\n        \"sourceIds\": [\n          \"dart-2026-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000484\",\n          \"rawKRW\": {\n            \"sales\": \"1133889695856\",\n            \"op\": \"788949832477\",\n            \"net\": \"680567064109\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\",\n              \"ifrs-full_SellingGeneralAndAdministrativeExpense\"\n            ],\n            \"op\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 3,\n        \"sales\": 0.711034409245,\n        \"op\": 0.406142139445,\n        \"sourceIds\": [\n          \"dart-2026-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261113001559\",\n          \"rawKRW\": {\n            \"sales\": \"711034409245\",\n            \"op\": \"406142139445\",\n            \"net\": \"177806984489\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\",\n              \"ifrs-full_SellingGeneralAndAdministrativeExpense\"\n            ],\n            \"op\": [\n              \"ifrs-full_ProfitLossFromOperatingActivities\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"highlightFormat\": \"trillion\",\n    \"metrics\": {\n      \"sales\": {\n        \"label\": \"판관비 차감 전 영업손익\",\n        \"help\": \"보고서의 영업이익에 판매비와관리비를 더한 값입니다. 금융상품 매매 총액과 구분하며 제조업 매출과 다릅니다.\"\n      },\n      \"op\": {\n        \"label\": \"영업이익\",\n        \"help\": \"같은 회계 범위의 영업이익입니다. 순이익과 구분합니다.\"\n      }\n    },\n    \"automaticUpdate\": {\n      \"provider\": \"OpenDART\",\n      \"scope\": \"Validated financial statements and explicitly labelled preliminary earnings\",\n      \"updatedAt\": \"2026.12.15\"\n    }\n  },\n  \"sources\": [\n    {\n      \"id\": \"annual\",\n      \"label\": \"키움증권 2025년 사업보고서 — 금융감독원 XBRL 재무제표\",\n      \"url\": \"https://opendart.fss.or.kr/xbrl/viewer/main.do?rcpNo=20260317000838\",\n      \"published\": \"2026.03.17\",\n      \"verifiedAt\": \"2026.10.07\"\n    },\n    {\n      \"id\": \"q2\",\n      \"label\": \"키움증권 2026년 반기보고서 — 금융감독원 XBRL 재무제표\",\n      \"url\": \"https://opendart.fss.or.kr/xbrl/viewer/main.do?rcpNo=20260813001767\",\n      \"published\": \"2026.08.13\",\n      \"verifiedAt\": \"2026.10.07\"\n    },\n    {\n      \"id\": \"dart-2025-annual\",\n      \"label\": \"2025년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000482\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2025-q2\",\n      \"label\": \"2025년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250811000522\",\n      \"published\": \"2025.08.11\",\n      \"verifiedAt\": \"2026.10.08\"\n    },\n    {\n      \"id\": \"dart-2026-q1\",\n      \"label\": \"2026년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260513000684\",\n      \"published\": \"2026.05.13\",\n      \"verifiedAt\": \"2026.10.08\"\n    },\n    {\n      \"id\": \"dart-2026-q2\",\n      \"label\": \"2026년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000484\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"business-reviewed-2026\",\n      \"label\": \"키움증권 최신 정기보고서 · 사업의 내용\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813001767\",\n      \"published\": \"2026.08.13\",\n      \"verifiedAt\": \"2026.10.09\"\n    },\n    {\n      \"id\": \"dart-2026-q3\",\n      \"label\": \"2026년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001559\",\n      \"published\": \"2026.11.13\",\n      \"verifiedAt\": \"2026.11.15\"\n    }\n  ],\n  \"sectionSourceIds\": {\n    \"business\": [\n      \"business-reviewed-2026\"\n    ],\n    \"drivers\": [\n      \"q2\",\n      \"business-reviewed-2026\"\n    ]\n  },\n  \"glossary\": [\n    {\n      \"name\": \"연결 기준\",\n      \"desc\": \"회사와 지배하는 자회사의 재무 정보를 하나로 합친 기준입니다. 내부 거래는 제거합니다.\"\n    },\n    {\n      \"name\": \"기업금융\",\n      \"desc\": \"기업의 자금조달·투자·인수합병 등에 필요한 금융 서비스를 제공하는 사업입니다.\"\n    },\n    {\n      \"name\": \"신용공여\",\n      \"desc\": \"대출이나 지급보증 등으로 고객에게 신용을 제공하는 것입니다.\"\n    },\n    {\n      \"name\": \"판관비\",\n      \"desc\": \"판매비와 관리비입니다. 제품 판매와 회사 운영에 드는 비용을 뜻합니다.\"\n    },\n    {\n      \"name\": \"판관비 차감 전 영업손익\",\n      \"desc\": \"영업이익에 판매비와 관리비를 더한 계산 지표입니다. 금융상품 매매 총액을 포함한 영업수익이나 제조업 매출과 구분합니다.\"\n    },\n    {\n      \"name\": \"신용 위험\",\n      \"desc\": \"거래 상대가 약정한 돈을 지급하지 못해 손실이 생길 수 있는 위험입니다.\"\n    },\n    {\n      \"name\": \"조달\",\n      \"desc\": \"사업에 필요한 자금·원료·제품 등을 확보하는 것입니다. 은행에서는 예금 등으로 운용 자금을 마련하는 의미로 쓰입니다.\"\n    }\n  ],\n  \"presentation\": {\n    \"compact\": true,\n    \"chartStyle\": \"comparison\"\n  }\n}\n"
+        },
+        {
+          "path": "data/companies/samji.json",
+          "content": "{\n  \"schemaVersion\": 1,\n  \"profile\": {\n    \"key\": \"samji\",\n    \"name\": \"삼지전자\",\n    \"ticker\": \"037460\",\n    \"rank\": 187,\n    \"type\": \"전자유통·통신·설비\"\n  },\n  \"overview\": {\n    \"short\": \"삼지전자는 통신장비와 관련 사업을 운영합니다.\",\n    \"summary\": \"삼지전자는 통신장비와 관련 사업을 운영합니다. 중계기·무선 접속 장비 등을 개발·공급합니다.\",\n    \"takeaways\": [\n      \"삼지전자는 통신장비와 관련 사업을 운영합니다.\",\n      \"중계기·무선 접속 장비 등을 개발·공급합니다.\",\n      \"연결 매출의 큰 비중은 에스에이엠티 등 전자부품 유통입니다.\",\n      \"반도체 설비 등 건설·기계설비 사업도 포함됩니다.\",\n      \"통신장비 본업과 유통 매출·마진, 공사 손익을 구분합니다.\"\n    ],\n    \"business\": [\n      {\n        \"name\": \"통신장비\",\n        \"desc\": \"중계기·무선 접속과 관련 장비를 공급합니다.\"\n      },\n      {\n        \"name\": \"전자부품 유통\",\n        \"desc\": \"계열사를 통해 반도체·패널 등 부품을 유통합니다.\"\n      },\n      {\n        \"name\": \"건설·설비\",\n        \"desc\": \"산업 설비 설치·공사와 유지보수를 수행합니다.\"\n      }\n    ],\n    \"drivers\": [\n      {\n        \"title\": \"유통 수요\",\n        \"desc\": \"전자부품 주문·단가와 재고·채권을 확인합니다.\"\n      },\n      {\n        \"title\": \"통신 투자\",\n        \"desc\": \"국내외 망 구축과 장비 채택을 봅니다.\"\n      },\n      {\n        \"title\": \"공사·자금\",\n        \"desc\": \"설비 공사 진행과 운전자금·연결 원가를 확인합니다.\"\n      }\n    ],\n    \"financialNote\": \"연결 기준입니다. 분기는 실제 3개월 실적이며 반기 누적과 구분합니다.\",\n    \"quarterlyNote\": \"공식 손익계산서의 각 3개월 실적입니다.\"\n  },\n  \"market\": {},\n  \"financials\": {\n    \"unit\": \"KRW_trillion\",\n    \"basis\": \"consolidated\",\n    \"verification\": {\n      \"status\": \"verified\",\n      \"verifiedAt\": \"2026.10.14\"\n    },\n    \"annual\": [\n      {\n        \"year\": 2024,\n        \"sales\": 3.359681220937,\n        \"op\": 0.11561319825,\n        \"net\": 0.094101246232,\n        \"sourceIds\": [\n          \"dart-2024-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20250313001096\",\n          \"rawKRW\": {\n            \"sales\": \"3359681220937\",\n            \"op\": \"115613198250\",\n            \"net\": \"94101246232\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"sales\": 4.291096557599,\n        \"op\": 0.162447915281,\n        \"net\": 0.118349095866,\n        \"sourceIds\": [\n          \"dart-2025-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260317000862\",\n          \"rawKRW\": {\n            \"sales\": \"4291096557599\",\n            \"op\": \"162447915281\",\n            \"net\": \"118349095866\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"quarterly\": [\n      {\n        \"year\": 2025,\n        \"quarter\": 2,\n        \"sales\": 1.054955529482,\n        \"op\": 0.029226329986,\n        \"sourceIds\": [\n          \"dart-2025-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20250814002701\",\n          \"rawKRW\": {\n            \"sales\": \"1054955529482\",\n            \"op\": \"29226329986\",\n            \"net\": \"20771930396\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 1,\n        \"sales\": 1.904436094238,\n        \"op\": 0.334208579274,\n        \"sourceIds\": [\n          \"dart-2026-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000263\",\n          \"rawKRW\": {\n            \"sales\": \"1904436094238\",\n            \"op\": \"334208579274\",\n            \"net\": \"248376083790\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 2,\n        \"sales\": 2.69037822573,\n        \"op\": 0.158401255463,\n        \"sourceIds\": [\n          \"dart-2026-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000273\",\n          \"rawKRW\": {\n            \"sales\": \"2690378225730\",\n            \"op\": \"158401255463\",\n            \"net\": \"113401741932\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 3,\n        \"sales\": 2.88196186573,\n        \"op\": 0.09051921448,\n        \"sourceIds\": [\n          \"dart-2026-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000282\",\n          \"rawKRW\": {\n            \"sales\": \"2881961865730\",\n            \"op\": \"90519214480\",\n            \"net\": \"74627143443\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"automaticUpdate\": {\n      \"provider\": \"OpenDART\",\n      \"scope\": \"Validated financial statements and explicitly labelled preliminary earnings\",\n      \"updatedAt\": \"2026.12.15\"\n    }\n  },\n  \"sources\": [\n    {\n      \"id\": \"dart-2025-annual\",\n      \"label\": \"2025년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000862\",\n      \"published\": \"2026.03.17\",\n      \"verifiedAt\": \"2026.10.14\"\n    },\n    {\n      \"id\": \"dart-2026-q1\",\n      \"label\": \"2026년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000263\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2026-q2\",\n      \"label\": \"2026년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000273\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2024-annual\",\n      \"label\": \"2024년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250313001096\",\n      \"published\": \"2025.03.13\",\n      \"verifiedAt\": \"2026.10.14\"\n    },\n    {\n      \"id\": \"dart-2025-q2\",\n      \"label\": \"2025년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002701\",\n      \"published\": \"2025.08.14\",\n      \"verifiedAt\": \"2026.10.14\"\n    },\n    {\n      \"id\": \"business\",\n      \"label\": \"삼지전자 최신 정기보고서 · 사업의 내용\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003131\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.14\"\n    },\n    {\n      \"id\": \"dart-2026-q3\",\n      \"label\": \"2026년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000282\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    }\n  ],\n  \"sectionSourceIds\": {\n    \"business\": [\n      \"business\"\n    ],\n    \"drivers\": [\n      \"business\"\n    ]\n  },\n  \"glossary\": [\n    {\n      \"name\": \"연결 기준\",\n      \"desc\": \"회사와 지배하는 자회사의 재무 정보를 하나로 합친 기준입니다. 내부 거래는 제거합니다.\"\n    },\n    {\n      \"name\": \"마진\",\n      \"desc\": \"판매가격과 관련 비용 사이의 차이 또는 이익의 정도입니다.\"\n    },\n    {\n      \"name\": \"운전자금\",\n      \"desc\": \"재고 확보와 외상 매출 회수 등 일상적인 영업에 필요한 자금입니다.\"\n    }\n  ],\n  \"presentation\": {\n    \"compact\": true,\n    \"chartStyle\": \"comparison\"\n  }\n}\n"
+        },
+        {
+          "path": "data/companies/samt.json",
+          "content": "{\n  \"schemaVersion\": 1,\n  \"profile\": {\n    \"key\": \"samt\",\n    \"name\": \"에스에이엠티\",\n    \"ticker\": \"031330\",\n    \"rank\": 109,\n    \"type\": \"전자부품 유통\"\n  },\n  \"overview\": {\n    \"short\": \"에스에이엠티는 반도체 등 전자부품을 유통하는 회사\",\n    \"summary\": \"에스에이엠티는 반도체 등 전자부품을 유통하는 회사입니다. 메모리·시스템반도체와 OLED 패널 등을 판매합니다.\",\n    \"takeaways\": [\n      \"에스에이엠티는 반도체 등 전자부품을 유통하는 회사입니다.\",\n      \"메모리·시스템반도체와 OLED 패널 등을 판매합니다.\",\n      \"제조사에서 조달한 부품을 국내외 전자기기 고객에게 공급합니다.\",\n      \"자체 칩 제조사와 달리 재고·채권 관리가 핵심입니다.\",\n      \"매출 규모와 유통 마진, 운전자금 부담을 함께 봐야 합니다.\"\n    ],\n    \"business\": [\n      {\n        \"name\": \"반도체 유통\",\n        \"desc\": \"메모리와 시스템반도체를 조달·판매합니다.\"\n      },\n      {\n        \"name\": \"전자부품\",\n        \"desc\": \"디스플레이 패널과 모듈 등 부품을 공급합니다.\"\n      },\n      {\n        \"name\": \"완제품·기타\",\n        \"desc\": \"일부 디지털 완제품 유통과 기타 수익 사업을 운영합니다.\"\n      }\n    ],\n    \"drivers\": [\n      {\n        \"title\": \"고객 생산\",\n        \"desc\": \"전자기기 고객의 부품 주문과 단가를 확인합니다.\"\n      },\n      {\n        \"title\": \"재고·채권\",\n        \"desc\": \"재고 평가와 매출채권 회수, 차입 부담을 봅니다.\"\n      },\n      {\n        \"title\": \"유통 수익성\",\n        \"desc\": \"판매량과 매입·판매가격 차이, 환율 영향을 구분합니다.\"\n      }\n    ],\n    \"financialNote\": \"연결 기준입니다. 분기는 실제 3개월 실적이며 반기 누적과 구분합니다.\",\n    \"quarterlyNote\": \"공식 손익계산서의 각 3개월 실적입니다.\"\n  },\n  \"market\": {},\n  \"financials\": {\n    \"unit\": \"KRW_trillion\",\n    \"basis\": \"consolidated\",\n    \"verification\": {\n      \"status\": \"verified\",\n      \"verifiedAt\": \"2026.10.14\"\n    },\n    \"annual\": [\n      {\n        \"year\": 2023,\n        \"sales\": 2.145067678998,\n        \"op\": 0.05354264195,\n        \"net\": 0.032941534857,\n        \"sourceIds\": [\n          \"dart-2023-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000236\",\n          \"rawKRW\": {\n            \"sales\": \"2145067678998\",\n            \"op\": \"53542641950\",\n            \"net\": \"32941534857\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2024,\n        \"sales\": 2.889473317092,\n        \"op\": 0.067370165204,\n        \"net\": 0.054362021237,\n        \"sourceIds\": [\n          \"dart-2024-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000243\",\n          \"rawKRW\": {\n            \"sales\": \"2889473317092\",\n            \"op\": \"67370165204\",\n            \"net\": \"54362021237\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"sales\": 3.756594166603,\n        \"op\": 0.113901010756,\n        \"net\": 0.075829307017,\n        \"sourceIds\": [\n          \"dart-2025-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000250\",\n          \"rawKRW\": {\n            \"sales\": \"3756594166603\",\n            \"op\": \"113901010756\",\n            \"net\": \"75829307017\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"quarterly\": [\n      {\n        \"year\": 2023,\n        \"quarter\": 1,\n        \"sales\": 0.483795055937,\n        \"op\": 0.012878926715,\n        \"sourceIds\": [\n          \"dart-2023-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000231\",\n          \"rawKRW\": {\n            \"sales\": \"483795055937\",\n            \"op\": \"12878926715\",\n            \"net\": \"5727135866\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2023,\n        \"quarter\": 2,\n        \"sales\": 0.490069846669,\n        \"op\": 0.012658185213,\n        \"sourceIds\": [\n          \"dart-2023-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000233\",\n          \"rawKRW\": {\n            \"sales\": \"490069846669\",\n            \"op\": \"12658185213\",\n            \"net\": \"6479891428\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2023,\n        \"quarter\": 3,\n        \"sales\": 0.541150642631,\n        \"op\": 0.015057241856,\n        \"sourceIds\": [\n          \"dart-2023-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000235\",\n          \"rawKRW\": {\n            \"sales\": \"541150642631\",\n            \"op\": \"15057241856\",\n            \"net\": \"8730629066\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2024,\n        \"quarter\": 1,\n        \"sales\": 0.689913749968,\n        \"op\": 0.021492992682,\n        \"sourceIds\": [\n          \"dart-2024-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000238\",\n          \"rawKRW\": {\n            \"sales\": \"689913749968\",\n            \"op\": \"21492992682\",\n            \"net\": \"15961250494\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2024,\n        \"quarter\": 2,\n        \"sales\": 0.718130680818,\n        \"op\": 0.01486403677,\n        \"sourceIds\": [\n          \"dart-2024-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000240\",\n          \"rawKRW\": {\n            \"sales\": \"718130680818\",\n            \"op\": \"14864036770\",\n            \"net\": \"21598801588\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2024,\n        \"quarter\": 3,\n        \"sales\": 0.734084883617,\n        \"op\": 0.014709472215,\n        \"sourceIds\": [\n          \"dart-2024-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000242\",\n          \"rawKRW\": {\n            \"sales\": \"734084883617\",\n            \"op\": \"14709472215\",\n            \"net\": \"7908203810\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"quarter\": 1,\n        \"sales\": 0.764364570949,\n        \"op\": 0.019538257149,\n        \"sourceIds\": [\n          \"dart-2025-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000244\",\n          \"rawKRW\": {\n            \"sales\": \"764364570949\",\n            \"op\": \"19538257149\",\n            \"net\": \"11909007621\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"quarter\": 2,\n        \"sales\": 0.918010552994,\n        \"op\": 0.022251510416,\n        \"sourceIds\": [\n          \"dart-2025-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000246\",\n          \"rawKRW\": {\n            \"sales\": \"918010552994\",\n            \"op\": \"22251510416\",\n            \"net\": \"14632250475\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"quarter\": 3,\n        \"sales\": 1.028642523522,\n        \"op\": 0.027157729967,\n        \"sourceIds\": [\n          \"dart-2025-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000247\",\n          \"rawKRW\": {\n            \"sales\": \"1028642523522\",\n            \"op\": \"27157729967\",\n            \"net\": \"14920740735\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 1,\n        \"sales\": 1.795378702839,\n        \"op\": 0.32730293254,\n        \"sourceIds\": [\n          \"dart-2026-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000251\",\n          \"rawKRW\": {\n            \"sales\": \"1795378702839\",\n            \"op\": \"327302932540\",\n            \"net\": \"242008530056\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 2,\n        \"sales\": 2.580464421806,\n        \"op\": 0.147642182848,\n        \"sourceIds\": [\n          \"dart-2026-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000252\",\n          \"rawKRW\": {\n            \"sales\": \"2580464421806\",\n            \"op\": \"147642182848\",\n            \"net\": \"105128279691\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 3,\n        \"sales\": 2.781284102224,\n        \"op\": 0.086342624142,\n        \"sourceIds\": [\n          \"dart-2026-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000254\",\n          \"rawKRW\": {\n            \"sales\": \"2781284102224\",\n            \"op\": \"86342624142\",\n            \"net\": \"71598819507\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\",\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"automaticUpdate\": {\n      \"provider\": \"OpenDART\",\n      \"scope\": \"Validated financial statements and explicitly labelled preliminary earnings\",\n      \"updatedAt\": \"2026.12.15\"\n    }\n  },\n  \"sources\": [\n    {\n      \"id\": \"dart-2025-annual\",\n      \"label\": \"2025년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000250\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2026-q1\",\n      \"label\": \"2026년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000251\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2026-q2\",\n      \"label\": \"2026년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000252\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2024-annual\",\n      \"label\": \"2024년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000243\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2025-q2\",\n      \"label\": \"2025년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000246\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"business\",\n      \"label\": \"에스에이엠티 최신 정기보고서 · 사업의 내용\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002896\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.14\"\n    },\n    {\n      \"id\": \"dart-2026-q3\",\n      \"label\": \"2026년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000254\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2023-q1\",\n      \"label\": \"2023년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000231\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2023-q2\",\n      \"label\": \"2023년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000233\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2023-q3\",\n      \"label\": \"2023년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000235\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2023-annual\",\n      \"label\": \"2023년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000236\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2024-q1\",\n      \"label\": \"2024년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000238\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2024-q2\",\n      \"label\": \"2024년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000240\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2024-q3\",\n      \"label\": \"2024년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000242\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2025-q1\",\n      \"label\": \"2025년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000244\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2025-q3\",\n      \"label\": \"2025년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000247\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    }\n  ],\n  \"sectionSourceIds\": {\n    \"business\": [\n      \"business\"\n    ],\n    \"drivers\": [\n      \"business\"\n    ]\n  },\n  \"glossary\": [\n    {\n      \"name\": \"연결 기준\",\n      \"desc\": \"회사와 지배하는 자회사의 재무 정보를 하나로 합친 기준입니다. 내부 거래는 제거합니다.\"\n    },\n    {\n      \"name\": \"OLED\",\n      \"desc\": \"소자가 스스로 빛을 내는 유기발광다이오드 디스플레이 기술입니다.\"\n    },\n    {\n      \"name\": \"차입\",\n      \"desc\": \"은행 대출이나 채권 발행 등으로 외부에서 돈을 빌리는 것입니다.\"\n    },\n    {\n      \"name\": \"디스플레이\",\n      \"desc\": \"정보나 영상을 보여주는 화면 장치 또는 화면 패널을 뜻합니다.\"\n    },\n    {\n      \"name\": \"조달\",\n      \"desc\": \"사업에 필요한 자금·원료·제품 등을 확보하는 것입니다. 은행에서는 예금 등으로 운용 자금을 마련하는 의미로 쓰입니다.\"\n    },\n    {\n      \"name\": \"마진\",\n      \"desc\": \"판매가격과 관련 비용 사이의 차이 또는 이익의 정도입니다.\"\n    },\n    {\n      \"name\": \"운전자금\",\n      \"desc\": \"재고 확보와 외상 매출 회수 등 일상적인 영업에 필요한 자금입니다.\"\n    }\n  ],\n  \"presentation\": {\n    \"compact\": true,\n    \"chartStyle\": \"comparison\"\n  }\n}\n"
+        },
+        {
+          "path": "data/companies/tsi.json",
+          "content": "{\n  \"schemaVersion\": 1,\n  \"profile\": {\n    \"key\": \"tsi\",\n    \"name\": \"티에스아이\",\n    \"ticker\": \"277880\",\n    \"rank\": 927,\n    \"type\": \"배터리 믹싱 설비\"\n  },\n  \"overview\": {\n    \"short\": \"배터리 재료를 혼합하는 장비를 만드는 회사\",\n    \"summary\": \"배터리 재료를 혼합하는 장비를 만드는 회사입니다. 활물질·도전재·결합재 등을 섞는 믹싱 공정이 주력입니다.\",\n    \"takeaways\": [\n      \"배터리 재료를 혼합하는 장비를 만드는 회사입니다.\",\n      \"활물질·도전재·결합재 등을 섞는 믹싱 공정이 주력입니다.\",\n      \"개별 장비와 혼합 라인 전체를 설계·공급합니다.\",\n      \"배관·전기 공사와 수리 등 관련 서비스도 합니다.\",\n      \"배터리 고객의 투자와 장비 납품 일정을 함께 봐야 합니다.\"\n    ],\n    \"business\": [\n      {\n        \"name\": \"믹싱 시스템\",\n        \"desc\": \"배터리 재료 혼합 라인을 설계·구축합니다.\"\n      },\n      {\n        \"name\": \"개별 장비\",\n        \"desc\": \"고객 주문에 맞춘 혼합 장비를 제작합니다.\"\n      },\n      {\n        \"name\": \"공사·유지관리\",\n        \"desc\": \"배관·전기 공사와 장비 수리 등을 제공합니다.\"\n      }\n    ],\n    \"drivers\": [\n      {\n        \"title\": \"배터리 투자\",\n        \"desc\": \"고객의 증설과 설비 발주가 수주를 좌우합니다.\"\n      },\n      {\n        \"title\": \"납품 일정\",\n        \"desc\": \"제작·설치·검수 시점에 따라 실적이 달라집니다.\"\n      },\n      {\n        \"title\": \"프로젝트 원가\",\n        \"desc\": \"맞춤 설계와 제작·현장 비용이 이익에 영향을 줍니다.\"\n      }\n    ],\n    \"financialNote\": \"연결 기준입니다. 분기는 실제 3개월 실적이며 반기 누적과 구분합니다.\",\n    \"quarterlyNote\": \"공식 손익계산서의 각 3개월 실적입니다.\"\n  },\n  \"market\": {},\n  \"financials\": {\n    \"unit\": \"KRW_trillion\",\n    \"basis\": \"consolidated\",\n    \"verification\": {\n      \"status\": \"verified\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    \"annual\": [\n      {\n        \"year\": 2023,\n        \"sales\": 0.261126660091,\n        \"op\": 0.001992444395,\n        \"net\": -0.00488977398,\n        \"sourceIds\": [\n          \"dart-2023-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260323001468\",\n          \"rawKRW\": {\n            \"sales\": \"261126660091\",\n            \"op\": \"1992444395\",\n            \"net\": \"-4889773980\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2024,\n        \"sales\": 0.271986540655,\n        \"op\": 0.015629831816,\n        \"net\": 0.02934016951,\n        \"sourceIds\": [\n          \"dart-2024-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260323001468\",\n          \"rawKRW\": {\n            \"sales\": \"271986540655\",\n            \"op\": \"15629831816\",\n            \"net\": \"29340169510\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"sales\": 0.264652706977,\n        \"op\": 0.008245032951,\n        \"net\": 0.003865215742,\n        \"sourceIds\": [\n          \"dart-2025-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260323001468\",\n          \"rawKRW\": {\n            \"sales\": \"264652706977\",\n            \"op\": \"8245032951\",\n            \"net\": \"3865215742\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"quarterly\": [\n      {\n        \"year\": 2025,\n        \"quarter\": 1,\n        \"sales\": 0.064478490755,\n        \"op\": 0.002022682982,\n        \"sourceIds\": [\n          \"dart-2025-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814001782\",\n          \"rawKRW\": {\n            \"sales\": \"64478490755\",\n            \"op\": \"2022682982\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"quarter\": 2,\n        \"sales\": 0.055704298543,\n        \"op\": 0.002258819859,\n        \"sourceIds\": [\n          \"dart-2025-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814001782\",\n          \"rawKRW\": {\n            \"sales\": \"55704298543\",\n            \"op\": \"2258819859\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"quarter\": 3,\n        \"sales\": 0.076568451152,\n        \"op\": 0.002604393919,\n        \"sourceIds\": [\n          \"dart-2025-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20251113000284\",\n          \"rawKRW\": {\n            \"sales\": \"76568451152\",\n            \"op\": \"2604393919\",\n            \"net\": \"2988565989\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 1,\n        \"sales\": 0.050879877575,\n        \"op\": 0.003801531594,\n        \"sourceIds\": [\n          \"dart-2026-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814001782\",\n          \"rawKRW\": {\n            \"sales\": \"50879877575\",\n            \"op\": \"3801531594\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 2,\n        \"sales\": 0.116645573199,\n        \"op\": 0.007092944338,\n        \"sourceIds\": [\n          \"dart-2026-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814001782\",\n          \"rawKRW\": {\n            \"sales\": \"116645573199\",\n            \"op\": \"7092944338\",\n            \"net\": \"5189808430\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 3,\n        \"sales\": 0.098589721974,\n        \"op\": 0.005179592816,\n        \"sourceIds\": [\n          \"dart-2026-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000162\",\n          \"rawKRW\": {\n            \"sales\": \"98589721974\",\n            \"op\": \"5179592816\",\n            \"net\": \"-8717687822\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"automaticUpdate\": {\n      \"provider\": \"OpenDART\",\n      \"scope\": \"Validated financial statements and explicitly labelled preliminary earnings\",\n      \"updatedAt\": \"2026.12.15\"\n    }\n  },\n  \"sources\": [\n    {\n      \"id\": \"dart-2025-annual\",\n      \"label\": \"2025년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001468\",\n      \"published\": \"2026.03.23\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2026-q1\",\n      \"label\": \"2026년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001782\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2026-q2\",\n      \"label\": \"2026년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001782\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2024-annual\",\n      \"label\": \"2024년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001468\",\n      \"published\": \"2026.03.23\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2025-q2\",\n      \"label\": \"2025년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001782\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2023-annual\",\n      \"label\": \"2023년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001468\",\n      \"published\": \"2026.03.23\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2025-q1\",\n      \"label\": \"2025년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001782\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2025-q3\",\n      \"label\": \"2025년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251113000284\",\n      \"published\": \"2025.11.13\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"report-20260323001468\",\n      \"label\": \"티에스아이 공식 손익계산서 · 연간 및 누적 차감 근거\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001468\",\n      \"published\": \"2026.03.23\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"report-20251113000284\",\n      \"label\": \"티에스아이 공식 손익계산서 · 연간 및 누적 차감 근거\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251113000284\",\n      \"published\": \"2025.11.13\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"business\",\n      \"label\": \"티에스아이 최신 정기보고서 · 사업의 내용\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001782\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2026-q3\",\n      \"label\": \"2026년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000162\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    }\n  ],\n  \"sectionSourceIds\": {\n    \"business\": [\n      \"business\"\n    ],\n    \"drivers\": [\n      \"business\"\n    ]\n  },\n  \"glossary\": [\n    {\n      \"name\": \"연결 기준\",\n      \"desc\": \"회사와 지배하는 자회사의 재무 정보를 하나로 합친 기준입니다. 내부 거래는 제거합니다.\"\n    },\n    {\n      \"name\": \"공정\",\n      \"desc\": \"제품을 만들거나 설비를 완성하기 위해 순서대로 진행하는 작업 단계입니다.\"\n    },\n    {\n      \"name\": \"납품\",\n      \"desc\": \"주문받은 제품을 정해진 조건에 맞춰 고객에게 공급하는 것입니다.\"\n    },\n    {\n      \"name\": \"수주\",\n      \"desc\": \"고객에게 공사·제품·서비스 주문을 받는 것입니다. 계약 금액이 즉시 전부 매출이 되는 것은 아닙니다.\"\n    },\n    {\n      \"name\": \"검수\",\n      \"desc\": \"납품한 제품·장비가 계약 조건에 맞는지 고객이 확인하는 절차입니다.\"\n    },\n    {\n      \"name\": \"지관\",\n      \"desc\": \"종이를 여러 겹 감거나 붙여 만든 관입니다. 원단·필름 등을 감는 심 등에 씁니다.\"\n    },\n    {\n      \"name\": \"도전재\",\n      \"desc\": \"배터리 전극 안에서 전기가 잘 흐르도록 돕는 첨가 소재입니다.\"\n    },\n    {\n      \"name\": \"반기\",\n      \"desc\": \"6개월 기간입니다. 반기 누적 실적은 한 분기의 3개월 실적과 다릅니다.\"\n    }\n  ],\n  \"presentation\": {\n    \"compact\": true,\n    \"chartStyle\": \"comparison\"\n  }\n}\n"
+        },
+        {
+          "path": "data/companies/tstrillion.json",
+          "content": "{\n  \"schemaVersion\": 1,\n  \"profile\": {\n    \"key\": \"tstrillion\",\n    \"name\": \"TS트릴리온\",\n    \"ticker\": \"317240\",\n    \"rank\": 1290,\n    \"type\": \"샴푸·헤어케어\"\n  },\n  \"overview\": {\n    \"short\": \"샴푸와 헤어케어 제품을 판매합니다.\",\n    \"summary\": \"샴푸와 헤어케어 제품을 판매합니다. 탈모 증상 완화 기능성 샴푸가 주요 제품입니다.\",\n    \"takeaways\": [\n      \"샴푸와 헤어케어 제품을 판매합니다.\",\n      \"탈모 증상 완화 기능성 샴푸가 주요 제품입니다.\",\n      \"외주생산으로 제품을 조달합니다.\",\n      \"연결회사에 광고·커피 판매 사업이 있습니다.\",\n      \"상품 판매와 광고·유통 비용을 함께 봐야 합니다.\"\n    ],\n    \"business\": [\n      {\n        \"name\": \"헤어케어\",\n        \"desc\": \"TS샴푸 등 두피·모발 제품을 판매합니다.\"\n      },\n      {\n        \"name\": \"유통\",\n        \"desc\": \"홈쇼핑·온라인 등 채널로 공급합니다.\"\n      },\n      {\n        \"name\": \"연결 사업\",\n        \"desc\": \"광고대행·커피 판매 등이 포함됩니다.\"\n      }\n    ],\n    \"drivers\": [\n      {\n        \"title\": \"브랜드 판매\",\n        \"desc\": \"샴푸 주문·재구매가 중요합니다.\"\n      },\n      {\n        \"title\": \"채널 비용\",\n        \"desc\": \"홈쇼핑·온라인 수수료를 확인해야 합니다.\"\n      },\n      {\n        \"title\": \"상품·광고비\",\n        \"desc\": \"외주생산·마케팅비가 이익을 좌우합니다.\"\n      }\n    ],\n    \"financialNote\": \"연결 기준입니다. 분기는 실제 3개월 실적이며 반기 누적과 구분합니다. 최신 공시에서 재분류·수정된 과거 비교값을 반영했습니다.\",\n    \"quarterlyNote\": \"공식 손익계산서의 각 3개월 실적입니다.\"\n  },\n  \"market\": {},\n  \"financials\": {\n    \"unit\": \"KRW_trillion\",\n    \"basis\": \"consolidated\",\n    \"verification\": {\n      \"status\": \"verified\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    \"annual\": [\n      {\n        \"year\": 2023,\n        \"sales\": 0.039984448895,\n        \"op\": 0.000708439381,\n        \"net\": -0.002849346684,\n        \"sourceIds\": [\n          \"dart-2023-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260323001115\",\n          \"rawKRW\": {\n            \"sales\": \"39984448895\",\n            \"op\": \"708439381\",\n            \"net\": \"-2849346684\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2024,\n        \"sales\": 0.029682251187,\n        \"op\": 0.000688185096,\n        \"net\": -0.004994806205,\n        \"sourceIds\": [\n          \"dart-2024-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260323001115\",\n          \"rawKRW\": {\n            \"sales\": \"29682251187\",\n            \"op\": \"688185096\",\n            \"net\": \"-4994806205\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"sales\": 0.025086872532,\n        \"op\": 0.000025672167,\n        \"net\": -0.002008590829,\n        \"sourceIds\": [\n          \"dart-2025-annual\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261215000326\",\n          \"rawKRW\": {\n            \"sales\": \"25086872532\",\n            \"op\": \"25672167\",\n            \"net\": \"-2008590829\"\n          },\n          \"periodBasis\": \"annual\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"quarterly\": [\n      {\n        \"year\": 2025,\n        \"quarter\": 1,\n        \"sales\": 0.00708080889,\n        \"op\": 0.00042482823,\n        \"sourceIds\": [\n          \"dart-2025-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814002251\",\n          \"rawKRW\": {\n            \"sales\": \"7080808890\",\n            \"op\": \"424828230\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2025,\n        \"quarter\": 2,\n        \"sales\": 0.005426508533,\n        \"op\": -0.000663487828,\n        \"sourceIds\": [\n          \"dart-2025-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814002251\",\n          \"rawKRW\": {\n            \"sales\": \"5426508533\",\n            \"op\": \"-663487828\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 1,\n        \"sales\": 0.010068788747,\n        \"op\": 0.001108717673,\n        \"sourceIds\": [\n          \"dart-2026-q1\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814002251\",\n          \"rawKRW\": {\n            \"sales\": \"10068788747\",\n            \"op\": \"1108717673\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 2,\n        \"sales\": 0.007897130016,\n        \"op\": 0.000289576125,\n        \"sourceIds\": [\n          \"dart-2026-q2\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20260814002251\",\n          \"rawKRW\": {\n            \"sales\": \"7897130016\",\n            \"op\": \"289576125\",\n            \"net\": \"-131475650\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      },\n      {\n        \"year\": 2026,\n        \"quarter\": 3,\n        \"sales\": 0.008790594003,\n        \"op\": 0.001067875903,\n        \"sourceIds\": [\n          \"dart-2026-q3\"\n        ],\n        \"dart\": {\n          \"receipt\": \"20261116000266\",\n          \"rawKRW\": {\n            \"sales\": \"8790594003\",\n            \"op\": \"1067875903\",\n            \"net\": \"-204956877\"\n          },\n          \"periodBasis\": \"three-month\",\n          \"accounts\": {\n            \"sales\": [\n              \"ifrs-full_Revenue\"\n            ],\n            \"op\": [\n              \"dart_OperatingIncomeLoss\"\n            ],\n            \"net\": [\n              \"ifrs-full_ProfitLoss\"\n            ]\n          }\n        }\n      }\n    ],\n    \"automaticUpdate\": {\n      \"provider\": \"OpenDART\",\n      \"scope\": \"Validated financial statements and explicitly labelled preliminary earnings\",\n      \"updatedAt\": \"2026.12.15\"\n    }\n  },\n  \"sources\": [\n    {\n      \"id\": \"dart-2025-annual\",\n      \"label\": \"2025년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000326\",\n      \"published\": \"2026.12.15\",\n      \"verifiedAt\": \"2026.12.15\"\n    },\n    {\n      \"id\": \"dart-2026-q1\",\n      \"label\": \"2026년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002251\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2026-q2\",\n      \"label\": \"2026년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002251\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2024-annual\",\n      \"label\": \"2024년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001115\",\n      \"published\": \"2026.03.23\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2025-q2\",\n      \"label\": \"2025년 2분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002251\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2023-annual\",\n      \"label\": \"2023년 연간 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001115\",\n      \"published\": \"2026.03.23\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2025-q1\",\n      \"label\": \"2025년 1분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002251\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"business\",\n      \"label\": \"TS트릴리온 최신 정기보고서 · 사업의 내용\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002251\",\n      \"published\": \"2026.08.14\",\n      \"verifiedAt\": \"2026.10.16\"\n    },\n    {\n      \"id\": \"dart-2026-q3\",\n      \"label\": \"2026년 3분기 연결 재무제표 · DART\",\n      \"url\": \"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000266\",\n      \"published\": \"2026.11.16\",\n      \"verifiedAt\": \"2026.11.16\"\n    }\n  ],\n  \"sectionSourceIds\": {\n    \"business\": [\n      \"business\"\n    ],\n    \"drivers\": [\n      \"business\"\n    ]\n  },\n  \"glossary\": [\n    {\n      \"name\": \"연결 기준\",\n      \"desc\": \"회사와 지배하는 자회사의 재무 정보를 하나로 합친 기준입니다. 내부 거래는 제거합니다.\"\n    },\n    {\n      \"name\": \"조달\",\n      \"desc\": \"사업에 필요한 자금·원료·제품 등을 확보하는 것입니다. 은행에서는 예금 등으로 운용 자금을 마련하는 의미로 쓰입니다.\"\n    },\n    {\n      \"name\": \"재분류\",\n      \"desc\": \"사업 구분이나 회계 표시가 바뀌어 과거 비교 수치를 같은 기준으로 다시 나누는 것입니다.\"\n    },\n    {\n      \"name\": \"기능성\",\n      \"desc\": \"일반 제품의 기본 용도에 더해 특정 성능이나 사용 목적에 맞춘 특성을 뜻합니다.\"\n    },\n    {\n      \"name\": \"반기\",\n      \"desc\": \"6개월 기간입니다. 반기 누적 실적은 한 분기의 3개월 실적과 다릅니다.\"\n    }\n  ],\n  \"presentation\": {\n    \"compact\": true,\n    \"chartStyle\": \"comparison\"\n  }\n}\n"
+        }
+      ]
+    },
+    "notice": {
+      "path": "data/dart-updates.json",
+      "content": "{\n  \"updates\": [\n    {\n      \"publishedAt\": \"2026-12-15T13:59:48.697Z\",\n      \"companies\": [\n        {\n          \"key\": \"kiwoom\",\n          \"name\": \"키움증권\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261215000482\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261215000484\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"samji\",\n          \"name\": \"삼지전자\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 1,\n              \"receipt\": \"20261215000263\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261215000273\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261215000282\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"samt\",\n          \"name\": \"에스에이엠티\",\n          \"periods\": [\n            {\n              \"year\": 2023,\n              \"quarter\": 1,\n              \"receipt\": \"20261215000231\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2023,\n              \"quarter\": 2,\n              \"receipt\": \"20261215000233\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2023,\n              \"quarter\": 3,\n              \"receipt\": \"20261215000235\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2023,\n              \"quarter\": null,\n              \"receipt\": \"20261215000236\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\",\n                \"net\"\n              ]\n            },\n            {\n              \"year\": 2024,\n              \"quarter\": 1,\n              \"receipt\": \"20261215000238\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2024,\n              \"quarter\": 2,\n              \"receipt\": \"20261215000240\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2024,\n              \"quarter\": 3,\n              \"receipt\": \"20261215000242\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2024,\n              \"quarter\": null,\n              \"receipt\": \"20261215000243\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2025,\n              \"quarter\": 1,\n              \"receipt\": \"20261215000244\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2025,\n              \"quarter\": 2,\n              \"receipt\": \"20261215000246\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2025,\n              \"quarter\": 3,\n              \"receipt\": \"20261215000247\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261215000250\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 1,\n              \"receipt\": \"20261215000251\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261215000252\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261215000254\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"tsi\",\n          \"name\": \"티에스아이\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261215000162\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"tstrillion\",\n          \"name\": \"TS트릴리온\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261215000326\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\"\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-11T15:12:47.742Z\",\n      \"companies\": [\n        {\n          \"key\": \"dydukyang\",\n          \"name\": \"디와이덕양\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261211000639\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-10T03:08:39.277Z\",\n      \"companies\": [\n        {\n          \"key\": \"chungdamglobal\",\n          \"name\": \"청담글로벌\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261210000121\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-09T11:30:18.880Z\",\n      \"companies\": [\n        {\n          \"key\": \"chaaihealthcare\",\n          \"name\": \"차AI헬스케어\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261209000359\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"daechang\",\n          \"name\": \"대창\",\n          \"periods\": [\n            {\n              \"year\": 2024,\n              \"quarter\": null,\n              \"receipt\": \"20261209000243\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-08T18:34:25.473Z\",\n      \"companies\": [\n        {\n          \"key\": \"exiongroup\",\n          \"name\": \"엑시온그룹\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261208000384\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-08T02:05:04.089Z\",\n      \"companies\": [\n        {\n          \"key\": \"isc\",\n          \"name\": \"ISC\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261207000429\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-07T08:20:03.494Z\",\n      \"companies\": [\n        {\n          \"key\": \"huonsglobal\",\n          \"name\": \"휴온스글로벌\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261204000660\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-04T07:59:15.865Z\",\n      \"companies\": [\n        {\n          \"key\": \"caelum\",\n          \"name\": \"케일럼\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261203000421\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"crowdworks\",\n          \"name\": \"크라우드웍스\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261203000400\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261203000404\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"sewhapnc\",\n          \"name\": \"세화피앤씨\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261204000505\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-03T07:30:27.305Z\",\n      \"companies\": [\n        {\n          \"key\": \"taewoong\",\n          \"name\": \"태웅\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261203000112\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-02T02:39:52.255Z\",\n      \"companies\": [\n        {\n          \"key\": \"aprogenbiologics\",\n          \"name\": \"에이프로젠바이오로직스\",\n          \"periods\": [\n            {\n              \"year\": 2022,\n              \"quarter\": null,\n              \"receipt\": \"20261201000337\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\",\n                \"net\"\n              ]\n            },\n            {\n              \"year\": 2023,\n              \"quarter\": null,\n              \"receipt\": \"20261201000342\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\",\n                \"net\"\n              ]\n            },\n            {\n              \"year\": 2024,\n              \"quarter\": null,\n              \"receipt\": \"20261201000348\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261201000350\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"aton\",\n          \"name\": \"아톤\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261202000090\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"curocell\",\n          \"name\": \"큐로셀\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261201000290\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"sfanexcel\",\n          \"name\": \"SFA넥셀\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261201000254\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-12-01T02:13:01.723Z\",\n      \"companies\": [\n        {\n          \"key\": \"hanwhacorp\",\n          \"name\": \"한화\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001517\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"hanwhalife\",\n          \"name\": \"한화생명\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001434\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"hyundaiinsurance\",\n          \"name\": \"현대해상\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001541\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"lotteinsurance\",\n          \"name\": \"롯데손해보험\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001683\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"miraelife\",\n          \"name\": \"미래에셋생명\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001510\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-30T08:30:06.120Z\",\n      \"companies\": [\n        {\n          \"key\": \"deokyangenergen\",\n          \"name\": \"덕양에너젠\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001665\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"hanwhageneral\",\n          \"name\": \"한화손해보험\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130000485\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"koreanre\",\n          \"name\": \"코리안리\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130000675\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"naurobotics\",\n          \"name\": \"나우로보틱스\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001684\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"sewhapnc\",\n          \"name\": \"세화피앤씨\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001531\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"sghealthcare\",\n          \"name\": \"에스지헬스케어\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261130001399\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-27T21:22:24.229Z\",\n      \"companies\": [\n        {\n          \"key\": \"inventagelab\",\n          \"name\": \"인벤티지랩\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261127002002\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-27T08:40:29.367Z\",\n      \"companies\": [\n        {\n          \"key\": \"creosg\",\n          \"name\": \"크레오에스지\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261127001916\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"net\"\n              ]\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261127001927\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"op\"\n              ]\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261127001934\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"enjet\",\n          \"name\": \"엔젯\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261127001216\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"seomamachinery\",\n          \"name\": \"서암기계공업\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261127000371\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"sticinvestment\",\n          \"name\": \"스틱인베스트먼트\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261127001641\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"wooyangpl\",\n          \"name\": \"우양피앤엘\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261127000773\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"ymtech\",\n          \"name\": \"와이엠텍\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261127001369\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-26T08:25:19.607Z\",\n      \"companies\": [\n        {\n          \"key\": \"udmtek\",\n          \"name\": \"유디엠텍\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261126000247\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-23T07:44:00.336Z\",\n      \"companies\": [\n        {\n          \"key\": \"artistcompany\",\n          \"name\": \"아티스트컴퍼니\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261123000121\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"fidelix\",\n          \"name\": \"피델릭스\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261123000228\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"samaaluminium\",\n          \"name\": \"삼아알미늄\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261123000065\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-20T20:26:06.533Z\",\n      \"companies\": [\n        {\n          \"key\": \"frtek\",\n          \"name\": \"에프알텍\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261120000540\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"polarisuno\",\n          \"name\": \"폴라리스우노\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261120000604\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-20T07:21:24.670Z\",\n      \"companies\": [\n        {\n          \"key\": \"aijinet\",\n          \"name\": \"아이지넷\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261120000004\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"dongilmetal\",\n          \"name\": \"동일금속\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261120000227\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        },\n        {\n          \"key\": \"hempharma\",\n          \"name\": \"HEM파마\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261120000490\",\n              \"preliminary\": false,\n              \"fields\": [\n                \"sales\",\n                \"op\"\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-19T20:42:28.898Z\",\n      \"companies\": [\n        {\n          \"key\": \"foodwell\",\n          \"name\": \"푸드웰\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261119000332\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"gnco\",\n          \"name\": \"지엔코\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261119000368\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"samsungsecurities\",\n          \"name\": \"삼성증권\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261119000345\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"tkgaikang\",\n          \"name\": \"티케이지애강\",\n          \"periods\": [\n            {\n              \"year\": 2025,\n              \"quarter\": null,\n              \"receipt\": \"20261119000335\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"publishedAt\": \"2026-11-19T07:30:12.241Z\",\n      \"companies\": [\n        {\n          \"key\": \"cosmaxbti\",\n          \"name\": \"코스맥스비티아이\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261119000220\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        },\n        {\n          \"key\": \"nextbiomedical\",\n          \"name\": \"넥스트바이오메디컬\",\n          \"periods\": [\n            {\n              \"year\": 2026,\n              \"quarter\": 1,\n              \"receipt\": \"20261119000181\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 2,\n              \"receipt\": \"20261119000185\",\n              \"preliminary\": false,\n              \"fields\": []\n            },\n            {\n              \"year\": 2026,\n              \"quarter\": 3,\n              \"receipt\": \"20261119000188\",\n              \"preliminary\": false,\n              \"fields\": []\n            }\n          ]\n        }\n      ]\n    }\n  ]\n}\n"
+    }
   }
 }
