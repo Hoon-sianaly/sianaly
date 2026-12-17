@@ -58,6 +58,35 @@
     },
     "annual": [
       {
+        "year": 2023,
+        "sales": 0.006787910936,
+        "op": -0.010557074113,
+        "net": -0.010041722918,
+        "sourceIds": [
+          "dart-2023-annual"
+        ],
+        "dart": {
+          "receipt": "20261217000560",
+          "rawKRW": {
+            "sales": "6787910936",
+            "op": "-10557074113",
+            "net": "-10041722918"
+          },
+          "periodBasis": "annual",
+          "accounts": {
+            "sales": [
+              "ifrs-full_Revenue"
+            ],
+            "op": [
+              "dart_OperatingIncomeLoss"
+            ],
+            "net": [
+              "ifrs-full_ProfitLoss"
+            ]
+          }
+        }
+      },
+      {
         "year": 2024,
         "sales": 0.004587636523,
         "op": -0.013377807751,
@@ -66,7 +95,7 @@
           "dart-2024-annual"
         ],
         "dart": {
-          "receipt": "20261001000607",
+          "receipt": "20261217000569",
           "rawKRW": {
             "sales": "4587636523",
             "op": "-13377807751",
@@ -95,7 +124,7 @@
           "dart-2025-annual"
         ],
         "dart": {
-          "receipt": "20261001000609",
+          "receipt": "20261217000582",
           "rawKRW": {
             "sales": "5151548437",
             "op": "-12314428922",
@@ -237,16 +266,16 @@
     "automaticUpdate": {
       "provider": "OpenDART",
       "scope": "Validated financial statements and explicitly labelled preliminary earnings",
-      "updatedAt": "2026.11.17"
+      "updatedAt": "2026.12.17"
     }
   },
   "sources": [
     {
       "id": "dart-2025-annual",
       "label": "2025년 연간 연결 재무제표 · DART",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000609",
-      "published": "2026.10.01",
-      "verifiedAt": "2026.10.14"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000582",
+      "published": "2026.12.17",
+      "verifiedAt": "2026.12.17"
     },
     {
       "id": "dart-2026-q1",
@@ -265,9 +294,9 @@
     {
       "id": "dart-2024-annual",
       "label": "2024년 연간 연결 재무제표 · DART",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000607",
-      "published": "2026.10.01",
-      "verifiedAt": "2026.10.14"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000569",
+      "published": "2026.12.17",
+      "verifiedAt": "2026.12.17"
     },
     {
       "id": "dart-2025-q2",
@@ -296,6 +325,13 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002138",
       "published": "2026.11.16",
       "verifiedAt": "2026.11.17"
+    },
+    {
+      "id": "dart-2023-annual",
+      "label": "2023년 연간 연결 재무제표 · DART",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000560",
+      "published": "2026.12.17",
+      "verifiedAt": "2026.12.17"
     }
   ],
   "sectionSourceIds": {
